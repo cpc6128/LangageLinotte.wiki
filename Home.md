@@ -1,0 +1,18 @@
+Lien vers les différents documents existant : 
+
+### Linotte 3.X
+
+pour l'instant ... rien !
+
+### Linotte 2.X
+
+http://langagelinotte.free.fr/linotte/10minutes/10minutes20.html
+
+https://bitbucket.org/metalm/langagelinotte/downloads/Documentation_Linotte_2.1.5.pdf
+
+### Linotte 1.X
+
+http://langagelinotte.free.fr/wiki/index.php?title=Accueil
+
+### Linotte 0.X 
+
