@@ -18,4 +18,6 @@ http://langagelinotte.free.fr/wiki/index.php?title=Accueil
 
 ### Linotte 0.X 
 
+https://bitbucket.org/metalm/langagelinotte/downloads/DecouvrirLinotte2008.pdf
+
 http://langagelinotte.free.fr/wikini/wakka.php?wiki=PagePrincipale
