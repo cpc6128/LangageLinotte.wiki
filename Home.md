@@ -24,7 +24,6 @@ Présentation en vidéo 4 : [Présentation de l’atelier de programmation du la
 
 Linotte en vidéo par Zamirh : [Présentation des capacités 2D du langage](http://www.dailymotion.com/video/xuuz6h_presentation-jeu-video-2d-en-linotte_videogames)
 
-Capacité du langage multi-toile : [Le multi-toile](https://www.youtube.com/watch?v=VugBph4x3L0)
 
 ### Linotte 1.X
 
