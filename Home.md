@@ -4,6 +4,8 @@ Lien vers les différents documents existants :
 
 pour l'instant ... rien !
 
+Vidéo 1 : https://www.youtube.com/watch?v=UTYbvkEoD08
+
 ### Linotte 2.X
 
 [Les bases syntaxiques ou découvrir Linotte en 10 minutes](http://langagelinotte.free.fr/linotte/10minutes/10minutes20.html)
