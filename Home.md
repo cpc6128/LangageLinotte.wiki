@@ -2,7 +2,7 @@ Lien vers les différents documents existants :
 
 ### Linotte 3.X
 
-pour l'instant ... rien !
+En cours de rédaction...
 
 Vidéo 1 : https://www.youtube.com/watch?v=UTYbvkEoD08
 
