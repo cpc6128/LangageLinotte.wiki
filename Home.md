@@ -4,7 +4,7 @@ Lien vers les différents documents existants :
 
 En cours de rédaction...
 
-Vidéo 1 : https://www.youtube.com/watch?v=UTYbvkEoD08
+Vidéos : https://www.youtube.com/playlist?list=PLAub6KyFegNLF_rmm93WQL7XPw0YyKpPq
 
 ### Linotte 2.X
 
