@@ -14,12 +14,13 @@ http://langagelinotte.free.fr/wordpress
 ## Présentation
 
 Linotte est un langage de programmation très simple à prendre en main. Ces principales caractéristiques sont :
-programmation impérative (pour les débutants)
-programmation fonctionnelle (pour la programmation d'algorithmes)
-programmation orientée objet
-programmation orientée prototype
-programmation graphique et événementielle
-programmation web dynamique
+
+- programmation impérative (pour les débutants)
+- programmation fonctionnelle (pour la programmation d'algorithmes)
+- programmation orientée objet
+- programmation orientée prototype
+- programmation graphique et événementielle
+- programmation web dynamique
 ## Des applications puissantes
 
 Malgré sa simplicité apparente, le langage peut produire des programmes complexes.
@@ -34,7 +35,10 @@ En 1 ligne, nous avons écrit un premier programme qui peut être directement ex
 
 La notion de variables en Linotte s'exprime à travers la notion d'acteurs. Un acteur est caractérisé par un nom, un rôle (un type) et une valeur.
 
-
+```
+prénom est un texte valant "Nicolas"
+affiche "Bonjour, " + prénom
+```
 La déclaration des variables est effectuée avant le bloc "début".
 Cet exemple créé l'acteur prénom typé texte et contiendra la valeur "Nicolas".
 Si vous l'essayez dans l'Atelier, vous obtiendrez à l'affichage :
