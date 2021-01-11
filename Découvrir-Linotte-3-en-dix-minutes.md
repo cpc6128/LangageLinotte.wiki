@@ -36,7 +36,7 @@ En 1 ligne, nous avons écrit un premier programme qui peut être directement ex
 
 La notion de variables en Linotte s'exprime à travers la notion d'acteurs. Un acteur est caractérisé par un nom, un rôle (un type) et une valeur.
 
-```
+```ruby
 prénom est un texte valant "Nicolas"
 affiche "Bonjour, " + prénom
 ```
