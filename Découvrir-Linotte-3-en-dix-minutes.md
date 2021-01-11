@@ -28,7 +28,9 @@ Malgré sa simplicité apparente, le langage peut produire des programmes comple
 
 ## Premier pas
 
-`affiche "Bonjour !"`
+```ruby
+affiche "Bonjour !"
+```
 
 En 1 ligne, nous avons écrit un premier programme qui peut être directement exécuté dans l'atelier Linotte.
 
@@ -55,7 +57,7 @@ Nous verrons à travers les exemples comment les utiliser.
 
 Le verbe Demander interroge l'utilisateur :
 
-```
+```java
 prénom est un texte
 affiche "Quel est ton prénom ?"
 demande prénom
@@ -64,7 +66,7 @@ affiche "Bonjour, " + prénom
 
 Le verbe Questionner peut être également utilisé :
 
-```
+```prolog
 prénom est un texte
 questionne prénom sur "Quel est ton prénom ?"
 affiche "Bonjour, " + prénom
