@@ -21,6 +21,7 @@ Linotte est un langage de programmation très simple à prendre en main. Ces pri
 - programmation orientée prototype
 - programmation graphique et événementielle
 - programmation web dynamique
+
 ## Des applications puissantes
 
 Malgré sa simplicité apparente, le langage peut produire des programmes complexes.
@@ -39,27 +40,37 @@ La notion de variables en Linotte s'exprime à travers la notion d'acteurs. Un a
 prénom est un texte valant "Nicolas"
 affiche "Bonjour, " + prénom
 ```
-La déclaration des variables est effectuée avant le bloc "début".
 Cet exemple créé l'acteur prénom typé texte et contiendra la valeur "Nicolas".
 Si vous l'essayez dans l'Atelier, vous obtiendrez à l'affichage :
-Bonjour, Nicolas
+`Bonjour, Nicolas`
 
-* Des types simples
+## Des types simples
 
 Le langage propose seulement 5 types qui sont :
 texte, nombre, drapeau, casier, espèce
 
 Nous verrons à travers les exemples comment les utiliser.
 
-* Interaction avec l'utilisateur
+## Interaction avec l'utilisateur
 
 Le verbe Demander interroge l'utilisateur :
 
+```
+prénom est un texte
+affiche "Quel est ton prénom ?"
+demande prénom
+affiche "Bonjour, " + prénom
+```
 
 Le verbe Questionner peut être également utilisé :
 
+```
+prénom est un texte
+questionne prénom sur "Quel est ton prénom ?"
+affiche "Bonjour, " + prénom
+```
 
-* Fonctions mathématiques
+## Fonctions mathématiques
 
 Les fonctions disponibles sont :
 Carré d'un nombre : carré x
