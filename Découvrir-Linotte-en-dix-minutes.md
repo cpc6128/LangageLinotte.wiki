@@ -1,17 +1,17 @@
-Dix minutes pour découvrir les bases
+# Dix minutes pour découvrir les bases
 
 
-* Remarques
+### Remarques
 
 - Ce document présente rapidement quelques fonctionnalités du langage Linotte.
 - Ce n'est pas un tutoriel pour apprendre à programmer.
 
-* Prérequis
+### Prérequis
 
 - Avoir installé l'Atelier Linotte :
 http://langagelinotte.free.fr/wordpress
 
-* Présentation
+## Présentation
 
 Linotte est un langage de programmation très simple à prendre en main. Ces principales caractéristiques sont :
 programmation impérative (pour les débutants)
@@ -20,16 +20,17 @@ programmation orientée objet
 programmation orientée prototype
 programmation graphique et événementielle
 programmation web dynamique
-* Des applications puissantes
+## Des applications puissantes
 
 Malgré sa simplicité apparente, le langage peut produire des programmes complexes.
 
-* Premier pas
+## Premier pas
 
+`affiche "Bonjour !"`
 
-En 3 lignes, nous avons écrit un premier programme qui peut être directement exécuté dans l'atelier Linotte.
+En 1 ligne, nous avons écrit un premier programme qui peut être directement exécuté dans l'atelier Linotte.
 
-* Exemple avec une variable
+## Exemple avec une variable
 
 La notion de variables en Linotte s'exprime à travers la notion d'acteurs. Un acteur est caractérisé par un nom, un rôle (un type) et une valeur.
 
