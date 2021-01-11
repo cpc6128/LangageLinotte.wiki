@@ -57,7 +57,7 @@ Nous verrons à travers les exemples comment les utiliser.
 
 Le verbe Demander interroge l'utilisateur :
 
-```java
+```ruby
 prénom est un texte
 affiche "Quel est ton prénom ?"
 demande prénom
@@ -66,7 +66,7 @@ affiche "Bonjour, " + prénom
 
 Le verbe Questionner peut être également utilisé :
 
-```prolog
+```ruby
 prénom est un texte
 questionne prénom sur "Quel est ton prénom ?"
 affiche "Bonjour, " + prénom
