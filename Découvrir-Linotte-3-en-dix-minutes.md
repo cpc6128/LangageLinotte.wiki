@@ -75,26 +75,26 @@ affiche "Bonjour, " + prénom
 ## Fonctions mathématiques
 
 Les fonctions disponibles sont :
-- Carré d'un nombre : carré x
-- Cosinus : cos x
-- Sinus : sin x
-- Fonction exponentielle : exp x
-- Logarithme décimal: log x
-- Logarithme naturel: logn x
-- Valeur absolue : abs x
-- Racine carrée : racine x
-- Arrondi : arrondi x
-- Cube d'un nombre : cube x
-- Puissance : x puiss n
-- Modulo : x mod n
-- Et logique : x et n
-- Ou logique : x ou n
-- Xou logique : x xou n
-- Tangente : tan x
-- Arc cosinus : acos x
-- Arc sin : asin x
-- Arc tangente : atan x
-- Hasard : hasard x
+- Carré d'un nombre : `carré x`
+- Cosinus : `cos x`
+- Sinus : `sin x`
+- Fonction exponentielle : `exp x`
+- Logarithme décimal: `log x`
+- Logarithme naturel: `logn x`
+- Valeur absolue : `abs x`
+- Racine carrée : `racine x`
+- Arrondi : `arrondi x`
+- Cube d'un nombre : `cube x`
+- Puissance : `x puiss n`
+- Modulo : `x mod n`
+- Et logique : `x et n`
+- Ou logique : `x ou n`
+- Xou logique : `x xou n`
+- Tangente : `tan x`
+- Arc cosinus : `acos x`
+- Arc sin : `asin x`
+- Arc tangente : `atan x`
+- Hasard : `hasard x`
 
 Exemple simple :
 
@@ -124,26 +124,40 @@ syracuse :
 	affiche durée
 ```
 
-* Les conditions
+## Les conditions
 
 Le langage propose les conditions suivantes :
-si ? = ?, ?
-si ? != ?, ?
-si ? > ?, ?
-si ? < ?, ?
-si ? >= ?, ?
-si ? <= ?, ?
-si ? est en collision avec ?, ? (à utiliser avec des objets graphiques)
-si ? est vide, ?
-si ? est non vide, ?
-si ? est (vrai/faux), ?
-si ?, ?
-si ? contient ?, ?
+- `si 1 = 1 affiche "vrai"`
+- `si 1 != 1 affiche "faux"`
+- `si 2 > 1 affiche "vrai"`
+- `si 1 < 2 affiche "vrai"`
+- `si 1 >= 1 affiche "vrai"`
+- `si 2 <= 2 affiche "vrai"`
+- `si ?.collision(?) affiche "vrai"` (à utiliser avec des objets graphiques)
+- `si vrai affiche "vrai"`
+- `si "a" contient "banane" affiche "vrai"`
+
 Les conditions peuvent s'utiliser simplement sur une ligne :
 
+```ruby
+si (2 * 2) = (2 + 2) affiche "j'ai raison !"
+si (3 * 3) > (3 + 3) affiche "j'ai encore raison !"
+```
 
-On peut utiliser les blocs (*) :
+On peut utiliser les blocs :
 
+```ruby
+si (1 * 1) != (1 * 1)
+	affiche "j'ai dit :"
+	attends 500 millisecondes
+	affiche "tu as tort !"
+ferme
+sinon
+	affiche "j'ai dit :"
+	attends 500 millisecondes
+	affiche "j'ai toujours raison !"
+ferme
+```
 
 La clause Sinon peut également être utilisée :
 
