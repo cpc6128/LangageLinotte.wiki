@@ -152,6 +152,16 @@ si (1 * 1) != (1 * 1)
 	attends 500 millisecondes
 	affiche "tu as tort !"
 ferme
+```
+
+La clause Sinon peut également être utilisée :
+
+```ruby
+si (1 * 1) != (1 * 1)
+	affiche "j'ai dit :"
+	attends 500 millisecondes
+	affiche "tu as tort !"
+ferme
 sinon
 	affiche "j'ai dit :"
 	attends 500 millisecondes
@@ -159,10 +169,7 @@ sinon
 ferme
 ```
 
-La clause Sinon peut également être utilisée :
-
-
-* Les fonctions et paramètres
+## Les fonctions et paramètres
 
 Un programme en Linotte est constitué d'au minimum une fonction (par convention, on nomme la première fonction "principale") :
 
