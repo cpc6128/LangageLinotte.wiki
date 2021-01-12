@@ -183,29 +183,28 @@ addition : v1, v2
 * Les blocs
 
 Les blocs sont des structures internes à une fonction. On peut les utiliser dans des conditions ou les boucles.
-Un bloc termine avec le verbe fermer :
+Un bloc termine avec le verbe fermer.
 
 ```ruby
-code :
-	a est un nombre
-	b est un nombre
-	"Quelles sont les valeurs des nombres A et B :" !
-	a & b ?
-	"Le résultat est " + addition( a, b ) !
-
-addition :
-	*v1 est un nombre
-	*v2 est un nombre
-	retourne v1 + v2
+todo
 ```
 
 
-* La récursivité
+## La récursivité
 
 Implémenter des algorithmes récursifs en Linotte est possible. Le meilleur exemple... la suite de Fibonacci :
 
+```ruby
+n est un nombre
+affiche "Entrez un nombre :" !
+demande fibo(n)
 
-* Les boucles
+fibo : n
+	si n < 2 retourne n
+	sinon retourne fibo(n-1) + fibo(n-2)
+```
+
+## Les boucles
 
 Les boucles, briques essentielles lors de l'élaboration d'algorithme sont présentes sous différentes formes dans le langage Linotte.
 
