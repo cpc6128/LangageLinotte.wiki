@@ -108,20 +108,15 @@ affiche (2 puiss 23 + 5 * 6 - 1) / 3
 Exemple plus complexe :
 
 ```ruby
-/*La suite de Syracuse est définie ainsi :
-- on part d'un entier ;
-- s'il est pair, on le divise par 2 ; sinon, on le multiplie par 3 et on ajoute 1 ;
-- on recommence la même opération sur l'entier obtenu, et ainsi de suite ; la suite s'arrête si on arrive à 1.*/
-syracuse :
-	durée est un nombre
-	e est un nombre
-	demande e
-	tant que e != 1
-		durée prend durée + 1
-		si (e mod 2) = 0, e prend e / 2
-		sinon e prend e * 3 + 1
-	ferme
-	affiche durée
+durée est un nombre
+e est un nombre
+demande e
+tant que e != 1
+	durée prend durée + 1
+	si (e mod 2) = 0, e prend e / 2
+	sinon e prend e * 3 + 1
+ferme
+affiche durée
 ```
 
 ## Les conditions
