@@ -166,22 +166,38 @@ ferme
 
 ## Les fonctions et paramètres
 
-Un programme en Linotte est constitué d'au minimum une fonction (par convention, on nomme la première fonction "principale") :
+Il est parfois utile de découper un programme en plusieurs fonctions :
 
+```ruby
+a est un nombre
+b est un nombre
+affiche "Quelles sont les valeurs des nombres A et B :"
+demande a
+demande b
+affiche "Le résultat est " + addition( a, b )
 
-Il est parfois utile de découper un algorithme en plusieurs fonctions :
-
-
-Il suffit de préfixer un acteur d'un astérisque (*) et celui-ci devient un paramètre.
-
---> Une fonction peut être utilisé en tant que fonction mathématique si celle-ci retourne une valeur :
-
+addition : v1, v2
+	retourne v1 + v2
+```
 
 * Les blocs
 
 Les blocs sont des structures internes à une fonction. On peut les utiliser dans des conditions ou les boucles.
-Un bloc débute avec le verbe lire et termine avec le verbe fermer.
+Un bloc termine avec le verbe fermer :
 
+```ruby
+code :
+	a est un nombre
+	b est un nombre
+	"Quelles sont les valeurs des nombres A et B :" !
+	a & b ?
+	"Le résultat est " + addition( a, b ) !
+
+addition :
+	*v1 est un nombre
+	*v2 est un nombre
+	retourne v1 + v2
+```
 
 
 * La récursivité
