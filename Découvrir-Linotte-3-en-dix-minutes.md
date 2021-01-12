@@ -208,63 +208,113 @@ fibo : n
 
 Les boucles, briques essentielles lors de l'élaboration d'algorithme sont présentes sous différentes formes dans le langage Linotte.
 
-La forme la plus usuelle est "pour n de a à b ... " :
+### La forme la plus usuelle est "pour n de a à b ... " :
 
+```ruby
+todo
+```
 
-La forme "tant que condition ... " est également disponible :
+### La forme "tant que condition ... " est également disponible :
 
+```ruby
+todo
+```
 
-* Un peu de sucre ?
+## Un peu de sucre ?
 
 Quelques raccourcis très utiles sont proposés.
 
 - Raccourci pour le verbe Afficher :
 
+```ruby
+todo
+```
 
 - Raccourci pour le verbe Demander :
 
+```ruby
+todo
+```
 
 - Raccourci pour le verbe Valoir :
 
+```ruby
+todo
+```
 
 - Interpolation de chaîne :
 
+```ruby
+todo
+```
 
 - Regrouper plusieurs actions identiques en une ligne :
 
+```ruby
+todo
+```
+
 Au lieu d'écrire :
 
+```ruby
+todo
+```
 
 L'utilisation de l'esperluette contracte le livre ainsi :
 
+```ruby
+todo
+```
 
 - Regrouper plusieurs actions différentes en une ligne :
 
+```ruby
+todo
+```
 
 - A l'inverse, il est possible de découper une ligne !
 
+```ruby
+todo
+```
 
 Le joker est un acteur particulier car celui-ci est alimenté par Linotte dés que l'on utilise la forme simple des boucles : "pour chaque X ,".
 Dans cet exemple, à chaque itération, il prend une valeur successive du tableau "prénoms".
 
 - Inférence de types simples :
 
+```ruby
+todo
+```
 
-* Attraper les erreurs
+## Attraper les erreurs
 
 Nous sommes tous un peu des têtes de linotte... Une erreur est vite arrivée dans l'élaboration d'un algorithme. Pour s'en protéger, et surtout, pour mieux comprendre l'origine du problème, on entoure son algorithme du bloc Essayer. Celui-ci permet au développeur de procéder à son l'analyse et à sa correction :
 
+```ruby
+todo
+```
 
 Et si l'erreur est vraiment insaisissable, utilisons les grands moyens : le débogage.
 
+```ruby
+todo
+```
 
 On avance dans l'algorithme en cliquant sur le bouton "Pas à pas" de l'Atelier.
 
-* Parallélisation des traitements
+## Parallélisation des traitements
 
 Linotte est une tête bien faite ! Ce n'est pas une tâche mais plusieurs qu'elle est capable de traiter en même temps !
 Pas besoin de longues explications car c'est très simple à mettre en place.
 Au lieu d'utiliser le verbe Parcourir, on utilise le verbe Appeler :
 
+```ruby
+todo
+```
 
 Le verbe Observer attend que toutes les tâches "sleep" soient terminées.
+
+```ruby
+todo
+```
