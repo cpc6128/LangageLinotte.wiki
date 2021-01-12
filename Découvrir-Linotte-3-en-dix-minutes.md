@@ -75,34 +75,54 @@ affiche "Bonjour, " + prénom
 ## Fonctions mathématiques
 
 Les fonctions disponibles sont :
-Carré d'un nombre : carré x
-Cosinus : cos x
-Sinus : sin x
-Fonction exponentielle : exp x
-Logarithme décimal: log x
-Logarithme naturel: logn x
-Valeur absolue : abs x
-Racine carrée : racine x
-Arrondi : arrondi x
-Cube d'un nombre : cube x
-Puissance : x puiss n
-Modulo : x mod n
-Et logique : x et n
-Ou logique : x ou n
-Xou logique : x xou n
-Tangente : tan x
-Arc cosinus : acos x
-Arc sin : asin x
-Arc tangente : atan x
-Hasard : hasard x
+- Carré d'un nombre : carré x
+- Cosinus : cos x
+- Sinus : sin x
+- Fonction exponentielle : exp x
+- Logarithme décimal: log x
+- Logarithme naturel: logn x
+- Valeur absolue : abs x
+- Racine carrée : racine x
+- Arrondi : arrondi x
+- Cube d'un nombre : cube x
+- Puissance : x puiss n
+- Modulo : x mod n
+- Et logique : x et n
+- Ou logique : x ou n
+- Xou logique : x xou n
+- Tangente : tan x
+- Arc cosinus : acos x
+- Arc sin : asin x
+- Arc tangente : atan x
+- Hasard : hasard x
+
 Exemple simple :
 
+```ruby
+affiche carré 4
+affiche 2 puiss 4
+affiche vrai ou faux
+affiche (2 puiss 23 + 5 * 6 - 1) / 3
+```
 
 Exemple plus complexe :
 
-
-D'autres fonctions seront proposées par le greffon Abaque : 
-http://code.google.com/p/abaque/
+```ruby
+/*La suite de Syracuse est définie ainsi :
+- on part d'un entier ;
+- s'il est pair, on le divise par 2 ; sinon, on le multiplie par 3 et on ajoute 1 ;
+- on recommence la même opération sur l'entier obtenu, et ainsi de suite ; la suite s'arrête si on arrive à 1.*/
+syracuse :
+	durée est un nombre
+	e est un nombre
+	demande e
+	tant que e != 1
+		durée prend durée + 1
+		si (e mod 2) = 0, e prend e / 2
+		sinon e prend e * 3 + 1
+	ferme
+	affiche durée
+```
 
 * Les conditions
 
