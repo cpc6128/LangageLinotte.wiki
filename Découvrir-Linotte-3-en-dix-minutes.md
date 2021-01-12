@@ -208,13 +208,13 @@ fibo : n
 
 Les boucles, briques essentielles lors de l'élaboration d'algorithme sont présentes sous différentes formes dans le langage Linotte.
 
-### La forme la plus usuelle est "pour n de a à b ... " :
+La forme la plus usuelle est "pour n de a à b ... " :
 
 ```ruby
 todo
 ```
 
-### La forme "tant que condition ... " est également disponible :
+La forme "tant que condition ... " est également disponible :
 
 ```ruby
 todo
