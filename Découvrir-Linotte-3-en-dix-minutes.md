@@ -315,7 +315,7 @@ demande prénom
 demande nom
 ```
 
-L'utilisation de l'esperluette contracte le livre ainsi :
+L'utilisation de l'esperluette compacte le livre ainsi :
 
 ```ruby
 prénom & nom est un texte
@@ -326,7 +326,9 @@ affiche "Je vous présente : " & prénom & nom
 - Regrouper plusieurs actions différentes en une ligne :
 
 ```ruby
-todo
+prénom & nom est un texte
+demande prénom ; affiche prénom
+demande nom ; affiche nom
 ```
 
 - A l'inverse, il est possible de découper une ligne !
@@ -335,13 +337,16 @@ todo
 todo
 ```
 
-Le joker est un acteur particulier car celui-ci est alimenté par Linotte dés que l'on utilise la forme simple des boucles : "pour chaque X ,".
+Le joker est un acteur particulier car celui-ci est alimenté par Linotte dés que l'on utilise la forme simple des boucles : "pour chaque X ".
 Dans cet exemple, à chaque itération, il prend une valeur successive du tableau "prénoms".
 
-- Inférence de types simples :
+- Inférence de types :
+L'interprète Linotte détermine automatique le rôle d'un acteur s'il n'est pas précisé.
 
 ```ruby
-todo
+prénom valant "Amandine" // nous avons supprimé "est un texte"
+âge valant 1 
+affiche "Bonjour, ${prénom} a ${âge*12} mois !"
 ```
 
 ## Attraper les erreurs
