@@ -98,7 +98,7 @@ Les fonctions disponibles sont :
 
 Exemple simple :
 
-```ruby
+```java
 affiche carré 4
 affiche 2 puiss 4
 affiche vrai ou faux
@@ -107,7 +107,7 @@ affiche (2 puiss 23 + 5 * 6 - 1) / 3
 
 Exemple plus complexe :
 
-```ruby
+```java
 durée est un nombre
 e est un nombre
 demande e
@@ -134,14 +134,14 @@ Le langage propose les conditions suivantes :
 
 Les conditions peuvent s'utiliser simplement sur une ligne :
 
-```ruby
+```java
 si (2 * 2) = (2 + 2) affiche "j'ai raison !"
 si (3 * 3) > (3 + 3) affiche "j'ai encore raison !"
 ```
 
 On peut utiliser les blocs :
 
-```ruby
+```java
 si (1 * 1) != (1 * 1)
 	affiche "j'ai dit :"
 	attends 500 millisecondes
@@ -151,7 +151,7 @@ ferme
 
 La clause Sinon peut également être utilisée :
 
-```ruby
+```java
 si (1 * 1) != (1 * 1)
 	affiche "j'ai dit :"
 	attends 500 millisecondes
@@ -200,7 +200,7 @@ nuage : suffix
 Les blocs sont des structures internes à une fonction. On peut les utiliser dans des conditions ou les boucles.
 Un bloc termine avec le verbe _fermer_.
 
-```ruby
+```java
 capitale est un texte
 tant que capitale != "Paris"
 	affiche "Quelle est la capitale de la France ?"
@@ -214,7 +214,7 @@ affiche "Bravo, tu es trop fort !"
 
 Implémenter des algorithmes récursifs en Linotte est possible. Le meilleur exemple... la suite de Fibonacci :
 
-```ruby
+```java
 n est un nombre
 affiche "Entrez un nombre :"
 demande n
@@ -231,7 +231,7 @@ Les boucles, briques essentielles lors de l'élaboration d'algorithme sont prés
 
 La forme la plus usuelle est "pour n de a à b ... " :
 
-```ruby
+```java
 notes est un casier de nombres
 prénoms est un casier de textes valant "Pierre", "Jacques", "Hugo"
 b est un nombre
@@ -251,7 +251,7 @@ question : prénom
 
 La forme "tant que condition ... " est également disponible :
 
-```ruby
+```java
 notes est un casier de nombres
 prénoms est un casier de textes valant "Pierre", "Jacques", "Hugo"
 b est un nombre
@@ -277,13 +277,13 @@ Quelques raccourcis très utiles sont proposés.
 
 - Raccourci pour le verbe Afficher :
 
-```ruby
+```java
 "Bonjour" !
 ```
 
 - Raccourci pour le verbe Demander :
 
-```ruby
+```java
 prénom est un texte
 prénom ?
 "Bonjour, " + prénom !
@@ -291,7 +291,7 @@ prénom ?
 
 - Raccourci pour le verbe Prendre :
 
-```ruby
+```java
 prénom est un texte
 prénom prend "Jules"
 prénom = "Jules"
@@ -299,7 +299,7 @@ prénom = "Jules"
 
 - Interpolation de chaîne :
 
-```ruby
+```java
 prénom est un texte valant "Amandine"
 affiche "Bonjour, ${prénom} !"
 ```
@@ -308,7 +308,7 @@ affiche "Bonjour, ${prénom} !"
 
 Au lieu d'écrire :
 
-```ruby
+```java
 prénom est un texte
 nom est un texte
 demande prénom
@@ -317,7 +317,7 @@ demande nom
 
 L'utilisation de l'esperluette compacte le livre ainsi :
 
-```ruby
+```java
 prénom & nom est un texte
 demande prénom & nom
 affiche "Je vous présente : " & prénom & nom
@@ -325,7 +325,7 @@ affiche "Je vous présente : " & prénom & nom
 
 - Regrouper plusieurs actions différentes en une ligne :
 
-```ruby
+```java
 prénom & nom est un texte
 demande prénom ; affiche prénom
 demande nom ; affiche nom
@@ -333,7 +333,7 @@ demande nom ; affiche nom
 
 - A l'inverse, il est possible de découper une ligne !
 
-```ruby
+```java
 todo
 ```
 
@@ -343,7 +343,7 @@ Dans cet exemple, à chaque itération, il prend une valeur successive du tablea
 - Inférence de types :
 L'interprète Linotte détermine automatique le rôle d'un acteur s'il n'est pas précisé.
 
-```ruby
+```java
 prénom valant "Amandine" // nous avons supprimé "est un texte"
 âge valant 1 
 affiche "Bonjour, ${prénom} a ${âge*12} mois !"
@@ -372,7 +372,7 @@ sinon affiche "Pfff, une erreur dans ton algorithme lorsque valeur=" + valeur
 
 Et si l'erreur est vraiment insaisissable, utilisons les grands moyens : le débogage.
 
-```ruby
+```java
 /* Algorithme farfelu */
 débogue
 valeur est un nombre valant 10
@@ -394,7 +394,7 @@ Linotte est une tête bien faite ! Ce n'est pas une tâche mais plusieurs qu'ell
 Pas besoin de longues explications car c'est très simple à mettre en place.
 Au lieu d'utiliser le verbe Parcourir, on utilise le verbe Appeler :
 
-```ruby
+```java
 principale :
 	pour chaque {7, 1, 3, 2, 5, 6, 4, 0, 3}, appelle sleep avec joker
 	observe sleep
