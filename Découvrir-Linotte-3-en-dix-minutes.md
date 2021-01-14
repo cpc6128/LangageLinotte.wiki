@@ -232,13 +232,43 @@ Les boucles, briques essentielles lors de l'élaboration d'algorithme sont prés
 La forme la plus usuelle est "pour n de a à b ... " :
 
 ```ruby
-todo
+notes est un casier de nombres
+prénoms est un casier de textes valant "Pierre", "Jacques", "Hugo"
+b est un nombre
+pour b de 0 à 2
+	ajoute question( prénoms{b} ) dans notes
+ferme
+pour b de 0 à 2
+	affiche "La note de " + prénoms{b} + " est " + notes{b}
+ferme
+
+question : prénom
+	valeur est un nombre
+	affiche "Quelle est la note de " + prénom + " ?"
+	demande valeur
+	retourne valeur
 ```
 
 La forme "tant que condition ... " est également disponible :
 
 ```ruby
-todo
+notes est un casier de nombres
+prénoms est un casier de textes valant "Pierre", "Jacques", "Hugo"
+b est un nombre
+tant que b < 3
+	ajoute question( prénoms{b} ) dans notes
+	b prend b + 1
+ferme
+tant que b > 0
+	b prend b - 1
+	affiche "La note de " + prénoms{b} + " est " + notes{b}
+ferme
+
+question : prénom
+	valeur est un nombre
+	affiche "Quelle est la note de " + prénom + " ?"
+	demande valeur
+	retourne valeur
 ```
 
 ## Un peu de sucre ?
