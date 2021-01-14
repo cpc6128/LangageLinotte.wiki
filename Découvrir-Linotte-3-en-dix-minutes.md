@@ -168,7 +168,7 @@ ferme
 
 Il est parfois utile de découper un programme en plusieurs fonctions :
 
-```prolog
+```cobol
 // Exemple inspiré du manuel utilisateur du CPC 6128 (page 32)
 efface tableau
 affiche dame("")
@@ -354,13 +354,36 @@ affiche "Bonjour, ${prénom} a ${âge*12} mois !"
 Nous sommes tous un peu des têtes de linotte... Une erreur est vite arrivée dans l'élaboration d'un algorithme. Pour s'en protéger, et surtout, pour mieux comprendre l'origine du problème, on entoure son algorithme du bloc Essayer. Celui-ci permet au développeur de procéder à son l'analyse et à sa correction :
 
 ```ruby
-todo
+/* Algorithme farfelu */
+valeur est un nombre valant 10
+essaie
+	tant que valeur > 0
+		valeur temporaire est un nombre valant valeur - 1
+		si (valeur / valeur temporaire) > 0
+			affiche "Je peux continuer"
+			valeur prend valeur - 1
+		ferme
+		sinon valeur prend valeur - 2
+	ferme
+ferme
+sinon affiche "Pfff, une erreur dans ton algorithme lorsque valeur=" + valeur
+
 ```
 
 Et si l'erreur est vraiment insaisissable, utilisons les grands moyens : le débogage.
 
 ```ruby
-todo
+/* Algorithme farfelu */
+débogue
+valeur est un nombre valant 10
+tant que valeur > 0
+	valeur temporaire est un nombre valant valeur - 1
+	si (valeur / valeur temporaire) > 0
+		affiche "Je peux continuer"
+		valeur prend valeur - 1
+	ferme
+	sinon valeur prend valeur - 2
+ferme
 ```
 
 On avance dans l'algorithme en cliquant sur le bouton "Pas à pas" de l'Atelier.
