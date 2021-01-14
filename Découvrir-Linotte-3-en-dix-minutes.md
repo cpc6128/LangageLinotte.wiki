@@ -306,20 +306,21 @@ affiche "Bonjour, ${prénom} !"
 
 - Regrouper plusieurs actions identiques en une ligne :
 
-```ruby
-todo
-```
-
 Au lieu d'écrire :
 
 ```ruby
-todo
+prénom est un texte
+nom est un texte
+demande prénom
+demande nom
 ```
 
 L'utilisation de l'esperluette contracte le livre ainsi :
 
 ```ruby
-todo
+prénom & nom est un texte
+demande prénom & nom
+affiche "Je vous présente : " & prénom & nom
 ```
 
 - Regrouper plusieurs actions différentes en une ligne :
