@@ -353,7 +353,7 @@ affiche "Bonjour, ${prénom} a ${âge*12} mois !"
 
 Nous sommes tous un peu des têtes de linotte... Une erreur est vite arrivée dans l'élaboration d'un algorithme. Pour s'en protéger, et surtout, pour mieux comprendre l'origine du problème, on entoure son algorithme du bloc Essayer. Celui-ci permet au développeur de procéder à son l'analyse et à sa correction :
 
-```ruby
+```cobol
 /* Algorithme farfelu */
 valeur est un nombre valant 10
 essaie
