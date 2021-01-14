@@ -395,7 +395,7 @@ Pas besoin de longues explications car c'est très simple à mettre en place.
 Au lieu d'utiliser le verbe Parcourir, on utilise le verbe Appeler :
 
 ```java
-pour chaque {7, 1, 3, 2, 5, 6, 4, 0, 3}, appelle sleep avec joker
+pour chaque {7, 1, 3, 2, 5, 6, 4, 0, 3} appelle sleep avec joker
 observe sleep
 
 sleep : élément
