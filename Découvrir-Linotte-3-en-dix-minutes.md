@@ -169,24 +169,44 @@ ferme
 Il est parfois utile de découper un programme en plusieurs fonctions :
 
 ```ruby
-a est un nombre
-b est un nombre
-affiche "Quelles sont les valeurs des nombres A et B :"
-demande a
-demande b
-affiche "Le résultat est " + addition( a, b )
+// Exemple inspiré du manuel utilisateur du CPC 6128 (page 32)
+efface tableau
+affiche dame("")
+affiche "Noire dans le gris du soir,"
+affiche dame("")
+affiche "Grise dans le noir. 
+"
+affiche nuage(",")
+affiche "Il fait noir comme dans un four,"
+affiche nuage(".")
+affiche "Tiens le petit jour. 
+"
+affiche dame(",")
+affiche "Rose dans les rayons bleus,"
+affiche dame(" :")
+affiche "Debout, paresseux. 
 
-addition : v1, v2
-	retourne v1 + v2
+Paul Verlaine."
+
+dame : suffix
+	retourne "Dame souris trotte" + suffix
+
+nuage : suffix
+	retourne "Un nuage passe" + suffix
 ```
 
 * Les blocs
 
 Les blocs sont des structures internes à une fonction. On peut les utiliser dans des conditions ou les boucles.
-Un bloc termine avec le verbe fermer.
+Un bloc termine avec le verbe _fermer_.
 
 ```ruby
-todo
+capitale est un texte
+tant que capitale != "Paris"
+	affiche "Quelle est la capitale de la France ?"
+	demande capitale
+ferme
+affiche "Bravo, tu es trop fort !"
 ```
 
 
@@ -196,8 +216,9 @@ Implémenter des algorithmes récursifs en Linotte est possible. Le meilleur exe
 
 ```ruby
 n est un nombre
-affiche "Entrez un nombre :" !
-demande fibo(n)
+affiche "Entrez un nombre :"
+demande n
+affiche fibo(n)
 
 fibo : n
 	si n < 2 retourne n
