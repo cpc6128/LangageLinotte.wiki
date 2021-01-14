@@ -353,7 +353,7 @@ affiche "Bonjour, ${prénom} a ${âge*12} mois !"
 
 Nous sommes tous un peu des têtes de linotte... Une erreur est vite arrivée dans l'élaboration d'un algorithme. Pour s'en protéger, et surtout, pour mieux comprendre l'origine du problème, on entoure son algorithme du bloc Essayer. Celui-ci permet au développeur de procéder à son l'analyse et à sa correction :
 
-```cobol
+```java
 /* Algorithme farfelu */
 valeur est un nombre valant 10
 essaie
@@ -395,11 +395,15 @@ Pas besoin de longues explications car c'est très simple à mettre en place.
 Au lieu d'utiliser le verbe Parcourir, on utilise le verbe Appeler :
 
 ```ruby
-todo
+principale :
+	pour chaque {7, 1, 3, 2, 5, 6, 4, 0, 3}, appelle sleep avec joker
+	observe sleep
+
+sleep :
+	* élément est un nombre
+	attends élément secondes
+	affiche élément
+	reviens
 ```
 
 Le verbe Observer attend que toutes les tâches "sleep" soient terminées.
-
-```ruby
-todo
-```
