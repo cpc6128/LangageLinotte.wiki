@@ -168,7 +168,7 @@ ferme
 
 Il est parfois utile de découper un programme en plusieurs fonctions :
 
-```c
+```bash
 // Exemple inspiré du manuel utilisateur du CPC 6128 (page 32)
 efface tableau
 affiche dame("")
