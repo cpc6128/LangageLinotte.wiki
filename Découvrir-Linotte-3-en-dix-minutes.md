@@ -399,8 +399,7 @@ principale :
 	pour chaque {7, 1, 3, 2, 5, 6, 4, 0, 3}, appelle sleep avec joker
 	observe sleep
 
-sleep :
-	* élément est un nombre
+sleep : élément
 	attends élément secondes
 	affiche élément
 	reviens
