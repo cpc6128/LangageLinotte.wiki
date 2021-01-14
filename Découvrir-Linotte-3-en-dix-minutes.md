@@ -278,25 +278,30 @@ Quelques raccourcis très utiles sont proposés.
 - Raccourci pour le verbe Afficher :
 
 ```ruby
-todo
+"Bonjour" !
 ```
 
 - Raccourci pour le verbe Demander :
 
 ```ruby
-todo
+prénom est un texte
+prénom ?
+"Bonjour, " + prénom !
 ```
 
-- Raccourci pour le verbe Valoir :
+- Raccourci pour le verbe Prendre :
 
 ```ruby
-todo
+prénom est un texte
+prénom prend "Jules"
+prénom = "Jules"
 ```
 
 - Interpolation de chaîne :
 
 ```ruby
-todo
+prénom est un texte valant "Amandine"
+affiche "Bonjour, ${prénom} !"
 ```
 
 - Regrouper plusieurs actions identiques en une ligne :
