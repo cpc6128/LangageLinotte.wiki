@@ -28,7 +28,7 @@ Malgré sa simplicité apparente, le langage peut produire des programmes comple
 
 ## Premier pas
 
-```ruby
+```java
 affiche "Bonjour !"
 ```
 
@@ -38,7 +38,7 @@ En 1 ligne, nous avons écrit un premier programme qui peut être directement ex
 
 La notion de variables en Linotte s'exprime à travers la notion d'acteurs. Un acteur est caractérisé par un nom, un rôle (un type) et une valeur.
 
-```ruby
+```java
 prénom est un texte valant "Nicolas"
 affiche "Bonjour, " + prénom
 ```
@@ -57,7 +57,7 @@ Nous verrons à travers les exemples comment les utiliser.
 
 Le verbe Demander interroge l'utilisateur :
 
-```ruby
+```java
 prénom est un texte
 affiche "Quel est ton prénom ?"
 demande prénom
@@ -66,7 +66,7 @@ affiche "Bonjour, " + prénom
 
 Le verbe Questionner peut être également utilisé :
 
-```ruby
+```java
 prénom est un texte
 questionne prénom sur "Quel est ton prénom ?"
 affiche "Bonjour, " + prénom
