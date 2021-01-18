@@ -468,7 +468,7 @@ semer : nom
 
 Exécutez ce programme dans l'atelier et admirez le résultat !
 
-Avez-vous remarqué dans le programme ci-dessus que l'on peut écrire `nom de fleur` ainsi `nom@fleur` !
+Remarque Avez-vous remarqué dans le programme ci-dessus que l'on peut écrire `couleur de fleur` ainsi `couleur@fleur` !
 
 Toutes les couleurs connues du langage s'affichent aléatoirement. Ce tableau est beau mais presque inutile ! Ce que l'on souhaite : c'est afficher le nom de la couleur dés que l'on passe la souris sur un des points colorés.
 
