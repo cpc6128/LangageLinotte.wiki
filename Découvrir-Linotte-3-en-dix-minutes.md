@@ -532,9 +532,9 @@ D'autres types d'évènements peuvent être utilisés : souris entrante, souris 
 
 ## Les prototypes
 
-Tels des Legos, les espèces sont des objets modifiables : on peut les enrichir pour y ajouter des nouveaux attributs et même, des méthodes fonctionnelles.
+Tels des Legos, les espèces sont des objets modifiables : on peut les enrichir pour y ajouter des nouveaux attributs et même, des fonctions.
 
-Dans l'exemple suivant, on associe la méthode fonctionnelle présentation à l'espèce Marjordome.
+Dans l'exemple suivant, on associe la fonctionne présentation à l'espèce Marjordome.
 
 ```java
 espèces
