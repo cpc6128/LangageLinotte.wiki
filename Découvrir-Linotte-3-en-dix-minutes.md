@@ -424,28 +424,19 @@ Le verbe Observer attend que toutes les tâches "sleep" soient terminées.
 L'exemple précédent introduit un nouveau type de variable : les espèces. Celles-ci peuvent contenir une ou plusieurs caractéristiques (ou attributs) :
 
 ```java
-Classification des animaux :
-    Espèces :
-        patte :: nombre
-        famille & repas & nom :: texte
-        l'espèce animal contient patte, famille, repas, nom
+espèces
+	patte est un nombre
+	famille & repas & nom est un texte
+	espèce animal contient patte, famille, repas, nom
 
-Principal :
-    Rôles :
-        chat :: animal, patte vaut 4, nom vaut "chat", ...
-famille vaut "félin", repas vaut "souris"
-        chien :: animal, patte vaut 4, nom vaut "chien", ...
-famille vaut "canidé", repas vaut "os"
-    Actions :
-        affiche détail(chat)
-        affiche détail(chien)
+principal :
+	chat est un animal, patte vaut 4, nom vaut "chat", famille vaut "félin", repas vaut "souris"
+	chien est un animal, patte vaut 4, nom vaut "chien", famille vaut "canidé", repas vaut "os"
+	affiche détail(chat)
+	affiche détail(chien)
 
-Détail :
-    Rôles :
-        * bébête :: animal
-    Actions :
-        retourne "Le " + nom@bébête + " de la famille des " + ...
-famille@bébête + "s" + " mange des " + repas@bébête
+détail : bébête
+	retourne "Le " + nom de bébête + " de la famille des " + famille de bébête + "s" + " mange des " + repas de bébête
 ```
 
 L'exécution de cet exemple affiche sur le tableau de l'Atelier les lignes suivantes :
