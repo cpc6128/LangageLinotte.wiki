@@ -430,8 +430,8 @@ espèces
 	espèce animal contient patte, famille, repas, nom
 
 principal :
-	chat est un animal, patte vaut 4, nom vaut "chat", famille vaut "félin", repas vaut "souris"
-	chien est un animal, patte vaut 4, nom vaut "chien", famille vaut "canidé", repas vaut "os"
+	chat est un animal, patte prend 4, nom prend "chat", famille prend "félin", repas prend "souris"
+	chien est un animal, patte prend 4, nom prend "chien", famille prend "canidé", repas prend "os"
 	affiche détail(chat)
 	affiche détail(chien)
 
