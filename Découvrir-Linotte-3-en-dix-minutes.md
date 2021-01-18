@@ -571,7 +571,7 @@ principal :
 	armée est un casier de stormtrooper
 	soldat est un nombre
 	attache attaquer à prototype
-  // On clone le prototype 100 fois pour constituer notre armée :
+	// On clone le prototype 100 fois pour constituer notre armée :
 	de 0 à 99, ajoute #prototype dans armée
 	affiche "àààà l'attaaaqueeee !"
 	pour soldat de 0 à 99 affiche "Le stormtrooper va effectuer une attaque de " + (armée{soldat}.attaquer()) + " points !"
@@ -582,45 +582,38 @@ attaquer :
 
 Sur le tableau, s'affiche 100 fois :
 
+```
 Le stormtrooper va effectuer une attaque de 1125 points !
-
+```
 
 ## Programmation d'IHM
 
 Et pour le plaisir, voici un exemple de création d'IHM en quelques lignes :
 
 ```java
-Test QI :
-        form :: formulaire, titre vaut "Question", largeur vaut 400, hauteur vaut 260
-        b1 :: bouton, texte vaut "Blanc", x vaut 30, y vaut 60
-        b2 :: bouton, texte vaut "Noir", x vaut 100, y vaut 60
-        l1 :: étiquette, texte vaut ...
-"Quelle est la couleur du cheval blanc d'Henri 4 ?", x vaut 30, y vaut 30
-        l2 :: étiquette, texte vaut "", x vaut 30, y vaut 100
-       
-Principal :
-    Actions :
-        Ajoute b1 & b2 & l1 & l2 dans form
-        Fais réagir b2 à "clic souris" pour réponse fausse
-        Fais réagir b1 à "souris entrante" pour bouger bouton
-        Fais réagir b1 à "clic souris" pour bouger bouton
-        Tant que vrai, temporise
+form est un formulaire, titre prend "Première question", largeur prend 400, hauteur prend 260
+bouton1 est un bouton, texte prend "Blanc", x prend 30, y prend 60
+bouton2 est un bouton, texte prend "Noir", x prend 100, y prend 60
+étiquette1 est un étiquette, texte prend "Quelle est la couleur du cheval blanc d'Henri 4 ?", x prend 30, y prend 30
+étiquette2 est un étiquette, texte prend "", x prend 30, y prend 100
 
-Réponse fausse :
-    Rôles :
-        *b :: bouton
-    Actions :
-        Texte @ l2 vaut "Tu es bien trop mauvais pour continuer le test !"
-        attends 3 secondes
-        termine
+ajoute bouton1 & bouton2 dans form // On ajoute les éléments de l'IHM à notre fenêtre "form"
+ajoute étiquette1 & étiquette2 dans form
 
-Bouger bouton :
-    Rôles :
-        *b :: bouton
-    Actions :
-        x @ b1 vaut hasard(320) + 30
-        y @ b1 vaut hasard(220) + 30
-        Reviens
+fais réagir bouton2 à "clic souris" pour réponse fausse
+fais réagir bouton1 à "souris entrante" pour bouger bouton
+fais réagir bouton1 à "clic souris" pour bouger bouton
+
+tant que vrai temporise
+
+réponse fausse : bouton // Objet qui reçoit l'action. Ici, le bouton "Noir"
+	texte de étiquette2 prend "Tu es bien trop mauvais pour continuer le test !"
+	reviens
+
+bouger bouton : bouton // Objet qui reçoit l'action. Ici, le bouton "Blanc"
+	x de bouton prend hasard(320) + 30
+	y de bouton prend hasard(220) + 30
+	reviens
 ```
 
 La fenêtre suivante s'ouvre 
