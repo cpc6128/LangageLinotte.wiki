@@ -417,3 +417,306 @@ sleep : élément
 ```
 
 Le verbe Observer attend que toutes les tâches "sleep" soient terminées.
+
+
+## Les espèces
+
+L'exemple précédent introduit un nouveau type de variable : les espèces. Celles-ci peuvent contenir une ou plusieurs caractéristiques (ou attributs) :
+
+```java
+Classification des animaux :
+    Espèces :
+        patte :: nombre
+        famille & repas & nom :: texte
+        l'espèce animal contient patte, famille, repas, nom
+
+Principal :
+    Rôles :
+        chat :: animal, patte vaut 4, nom vaut "chat", ...
+famille vaut "félin", repas vaut "souris"
+        chien :: animal, patte vaut 4, nom vaut "chien", ...
+famille vaut "canidé", repas vaut "os"
+    Actions :
+        affiche détail(chat)
+        affiche détail(chien)
+
+Détail :
+    Rôles :
+        * bébête :: animal
+    Actions :
+        retourne "Le " + nom@bébête + " de la famille des " + ...
+famille@bébête + "s" + " mange des " + repas@bébête
+```
+
+L'exécution de cet exemple affiche sur le tableau de l'Atelier les lignes suivantes :
+
+Le chat de la famille des félins mange des souris
+Le chien de la famille des canidés mange des os
+
+## L'héritage
+
+Le langage Linotte propose des espèces qui ont des capacités graphiques : elles peuvent s'afficher sur la toile. Nous avons vu précédemment le graffiti dont le rôle est d'afficher du texte ; Linotte propose également le cercle, le rectangle, l'image, le praxinoscope. La liste complète est disponible dans le tutoriel du langage.
+
+Chaque espèce contient ces attributs spécifiques tels que : la taille, la couleur, la transparence, etc. Ces attributs sont définis par le langage et sont modifiables par le programmeur.
+
+Regardons cet exemple simple affichant un nuage de points :
+
+```java
+Plantation :
+
+Principal :
+    Rôles :
+        § champs :: toile, couleur vaut "jaune mimosa"
+    Actions :
+        efface toile
+        projette champs
+        pour chaque couleurs, évoque semer(joker)
+        ("dès que la souris bouge, on termine la programme :")
+        temporise
+
+Semer :
+    Rôles :
+        * nom :: texte
+        § fleur :: point
+    Actions :
+        couleur@fleur vaut nom
+        taille@fleur vaut 10
+        déplace fleur vers hasard(600) et hasard(600)
+        projette fleur
+        retourne fleur
+```
+
+Exécutez ce programme dans l'atelier et admirez le résultat !
+
+Toutes les couleurs connues du langage s'affichent aléatoirement. Ce tableau est beau mais presque inutile ! Ce que l'on souhaite : c'est afficher le nom de la couleur dés que l'on passe la souris sur un des points colorés.
+Pour cela, nous allons créer l'espèce fleur qui héritera du point et qui contiendra un nouvel attribut : nom. Il portera le nom de la couleur.
+
+```java
+Plantation :
+    Espèces :
+        nom :: texte
+        l'espèce fleur hérite de point et contient nom
+
+Principal :
+    Rôles :
+        § champs :: toile, couleur vaut "jaune mimosa"
+        § fleurs :: casier de fleur
+        § message_fleur :: graffiti,  x vaut 114, y vaut 539, ...
+            couleur vaut "noir", texte vaut "Déplace la souris sur les fleurs !", position vaut 1, taille vaut 10
+        § pointeur :: point, couleur vaut "blanc"
+    Actions :
+        efface toile
+        projette champs & message_fleur & pointeur
+        pour chaque couleurs, ajoute semer(joker) dans fleurs
+        ("boucle infinie")
+        tant que vrai, lis
+            déplace pointeur vers sourisx et sourisy
+            pour chaque fleurs, lis
+                si pointeur est en collision avec joker alors ...
+texte@message_fleur vaut nom@joker
+            ferme
+            temporise
+        ferme
+
+Semer :
+    Rôles :
+        * nom :: texte
+        § fleur :: fleur
+    Actions :
+        couleur@fleur & nom@fleur vaut nom
+        taille@fleur vaut 10
+        déplace fleur vers hasard(600) et hasard(600)
+        projette fleur
+        retourne fleur
+```
+
+Vous êtes enfin prêt pour admirer, puis réviser vos couleurs !
+
+## Les évènements
+
+L'interaction avec les éléments graphiques est facilitée par l'association d'un traitement à une action effectuée par l'utilisateur.
+
+Dans l'exemple suivant, une action sera exécutée à la fin d'un glisser-déposer sur un des deux objets centre ou boule :
+
+```java
+Collision :
+        centre :: cercle,  x vaut 311, y vaut 285, ...
+couleur vaut "rouge", plein vaut "oui", rayon vaut 50
+        boule :: rectangle,  largeur vaut 40, ...
+hauteur vaut 20, couleur vaut "noir", plein vaut "oui"
+
+Principal :
+    Rôles :
+        § salle :: toile, couleur vaut "blanc"
+    Actions :
+        Efface toile
+        Projette salle & centre & boule
+        Fais réagir boule & centre à "glisser-déposer" pour changement
+        Tant que vrai, temporise
+
+Changement :
+    Actions :
+        Si boule est en collision avec centre alors couleur@centre vaut "jaune"
+        Sinon couleur @ centre vaut "rouge"
+        Reviens
+```
+
+D'autres types d'évènements peuvent être utilisés : souris entrante, souris sortante, clic souris, double clic souris et clic droit souris.
+
+## Les prototypes
+
+Tels des Legos, les espèces sont des objets modifiables : on peut les enrichir pour y ajouter des nouveaux attributs et même, des méthodes fonctionnelles.
+
+Dans l'exemple suivant, on associe la méthode fonctionnelle présentation à l'espèce Marjordome.
+
+```java
+Majordome  :
+    Espèces :
+        l'espèce marjordome hérite de entité
+
+Principal :
+    Rôles :
+        messager :: marjordome
+        nom :: texte <- "Jules"
+    Actions :
+        attache nom à messager
+        attache présentation à messager
+        affiche messager.présentation()
+
+présentation :
+    Rôles :
+        *moi :: marjordome
+    Actions :
+        retourne "Je suis votre serviteur " + nom@moi + "."  
+```
+
+Et sur le tableau, s'affiche :
+
+Je suis votre serviteur Jules.
+
+## Le clonage
+
+Linotte supporte nativement le clonage (duplication d'un objet à l'identique). Celui-ci est effectué en préfixant la variable du symbole dièse :
+
+```java
+L'attaque des clones :
+    Espèces :
+        énergie :: nombre valant 1000
+        l'espèce stormtrooper hérite de entité et contient énergie
+
+Principal :
+    Rôles :
+        § prototype :: stormtrooper, énergie vaut 1000
+        § armée :: casier de stormtrooper vide
+        § i :: nombre
+    Actions :
+        attache attaquer à prototype
+        ("On clone le prototype 100 fois pour constituer notre armée :")
+        de 0 à 99, ajoute #prototype dans armée
+        ("àààà l'attaaaqueeee !")
+        pour i de 0 à 99 ,affiche "Le stormtrooper va effectuer une attaque de " + (armée{i}.attaquer()) + " points !"
+
+Attaquer :
+    Rôles :
+        *moi :: stormtrooper
+    Actions :
+        retourne hasard(1000) + énergie@moi
+```
+
+Sur le tableau, s'affiche 100 fois :
+
+Le stormtrooper va effectuer une attaque de 1125 points !
+
+
+## Programmation d'IHM
+
+Et pour le plaisir, voici un exemple de création d'IHM en quelques lignes :
+
+```java
+Test QI :
+        form :: formulaire, titre vaut "Question", largeur vaut 400, hauteur vaut 260
+        b1 :: bouton, texte vaut "Blanc", x vaut 30, y vaut 60
+        b2 :: bouton, texte vaut "Noir", x vaut 100, y vaut 60
+        l1 :: étiquette, texte vaut ...
+"Quelle est la couleur du cheval blanc d'Henri 4 ?", x vaut 30, y vaut 30
+        l2 :: étiquette, texte vaut "", x vaut 30, y vaut 100
+       
+Principal :
+    Actions :
+        Ajoute b1 & b2 & l1 & l2 dans form
+        Fais réagir b2 à "clic souris" pour réponse fausse
+        Fais réagir b1 à "souris entrante" pour bouger bouton
+        Fais réagir b1 à "clic souris" pour bouger bouton
+        Tant que vrai, temporise
+
+Réponse fausse :
+    Rôles :
+        *b :: bouton
+    Actions :
+        Texte @ l2 vaut "Tu es bien trop mauvais pour continuer le test !"
+        attends 3 secondes
+        termine
+
+Bouger bouton :
+    Rôles :
+        *b :: bouton
+    Actions :
+        x @ b1 vaut hasard(320) + 30
+        y @ b1 vaut hasard(220) + 30
+        Reviens
+```
+
+La fenêtre suivante s'ouvre 
+
+
+
+## Programmation Web
+
+Et continuons notre plaisir en créant cette fois-ci une page HTML dynamique facilement : l'Atelier Linotte intègre un serveur Web (Jetty).
+
+Déposez le fichier suivant nommé syracuse.wliv dans le répertoire :
+C:\Documents and Settings\<utilisateur>\web (sous windows)
+/home/<utilisateur>/web (sous Linux)
+
+```java
+<%§ action :: texte vide%>
+<%§ n :: nombre vide%>
+<%§ durée :: nombre vide%>
+<html>
+<head><title>Suite de Syracuse en ligne</title></head>
+<body>
+<h1>Suite de Syracuse :</h1>
+<%
+   demande action
+   si action == "resultat" alors lis
+      demande n
+      tant que n > 1, lis
+                durée vaut durée + 1
+                si (n mod 2) == 0 alors n vaut n / 2
+                sinon n vaut n * 3 + 1
+          ferme        
+%>
+    La durée du vol est égale à <%affiche durée%>
+    <form action="syracuse.wliv" method="post">
+          <input type="submit" value="Recommencer" />
+    </form>   
+<%
+   ferme
+   sinon lis
+%>
+    <form action="syracuse.wliv" method="post">
+          <input type="hidden" name="action" value="resultat" />
+          Nombre de départ : <input type="texte" name="n"  />
+          <input type="submit" value="Calculer la durée" />
+    </form>
+<%
+   ferme
+%>
+</body>
+</html>
+```
+
+En ouvrant dans un navigateur l'url http://localhost:7777/syracuse.wliv, on obtient :
+
+
+
