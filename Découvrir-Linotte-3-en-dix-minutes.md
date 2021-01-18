@@ -562,28 +562,22 @@ Je suis votre serviteur Jules.
 Linotte supporte nativement le clonage (duplication d'un objet à l'identique). Celui-ci est effectué en préfixant la variable du symbole dièse :
 
 ```java
-L'attaque des clones :
-    Espèces :
-        énergie :: nombre valant 1000
-        l'espèce stormtrooper hérite de entité et contient énergie
+espèces
+	énergie est un nombre valant 1000
+	espèce stormtrooper hérite de entité et contient énergie
 
-Principal :
-    Rôles :
-        § prototype :: stormtrooper, énergie vaut 1000
-        § armée :: casier de stormtrooper vide
-        § i :: nombre
-    Actions :
-        attache attaquer à prototype
-        ("On clone le prototype 100 fois pour constituer notre armée :")
-        de 0 à 99, ajoute #prototype dans armée
-        ("àààà l'attaaaqueeee !")
-        pour i de 0 à 99 ,affiche "Le stormtrooper va effectuer une attaque de " + (armée{i}.attaquer()) + " points !"
+principal :
+	prototype est un stormtrooper, énergie prend 1000
+	armée est un casier de stormtrooper
+	soldat est un nombre
+	attache attaquer à prototype
+  // On clone le prototype 100 fois pour constituer notre armée :
+	de 0 à 99, ajoute #prototype dans armée
+	affiche "àààà l'attaaaqueeee !"
+	pour soldat de 0 à 99 affiche "Le stormtrooper va effectuer une attaque de " + (armée{soldat}.attaquer()) + " points !"
 
-Attaquer :
-    Rôles :
-        *moi :: stormtrooper
-    Actions :
-        retourne hasard(1000) + énergie@moi
+attaquer :
+	retourne hasard(1000) + énergie@moi
 ```
 
 Sur le tableau, s'affiche 100 fois :
