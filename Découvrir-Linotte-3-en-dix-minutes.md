@@ -455,28 +455,15 @@ Chaque espèce contient ces attributs spécifiques tels que : la taille, la coul
 Regardons cet exemple simple affichant un nuage de points :
 
 ```java
-Plantation :
+champs est une toile, couleur vaut "jaune mimosa"
+pour chaque couleurs, semer(joker)
 
-Principal :
-    Rôles :
-        § champs :: toile, couleur vaut "jaune mimosa"
-    Actions :
-        efface toile
-        projette champs
-        pour chaque couleurs, évoque semer(joker)
-        ("dès que la souris bouge, on termine la programme :")
-        temporise
-
-Semer :
-    Rôles :
-        * nom :: texte
-        § fleur :: point
-    Actions :
-        couleur@fleur vaut nom
-        taille@fleur vaut 10
-        déplace fleur vers hasard(600) et hasard(600)
-        projette fleur
-        retourne fleur
+semer : nom
+	fleur est un point
+	couleur@fleur vaut nom
+	taille@fleur vaut 10
+	déplace fleur vers hasard(600) et hasard(600)
+	retourne fleur
 ```
 
 Exécutez ce programme dans l'atelier et admirez le résultat !
