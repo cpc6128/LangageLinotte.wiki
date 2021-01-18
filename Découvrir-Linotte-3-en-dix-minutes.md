@@ -616,8 +616,7 @@ bouger bouton : bouton // Objet qui reçoit l'action. Ici, le bouton "Blanc"
 	reviens
 ```
 
-La fenêtre suivante s'ouvre 
-
+Testez cet exemple dans l'Atelier et répondez bien ! 😜
 
 
 ## Programmation Web
