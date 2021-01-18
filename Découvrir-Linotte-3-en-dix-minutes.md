@@ -313,6 +313,9 @@ prénom est un texte
 nom est un texte
 demande prénom
 demande nom
+affiche "Je vous présente : "
+affiche prénom
+affiche nom
 ```
 
 L'utilisation de l'esperluette compacte le livre ainsi :
