@@ -460,8 +460,8 @@ pour chaque couleurs, semer(joker)
 
 semer : nom
 	fleur est un point
-	couleur@fleur vaut nom
-	taille@fleur vaut 10
+	couleur@fleur prend nom
+	taille@fleur prend 10
 	déplace fleur vers hasard(600) et hasard(600)
 	retourne fleur
 ```
@@ -473,42 +473,33 @@ Toutes les couleurs connues du langage s'affichent aléatoirement. Ce tableau es
 Pour cela, nous allons créer l'espèce fleur qui héritera du point et qui contiendra un nouvel attribut : nom. Il portera le nom de la couleur.
 
 ```java
-Plantation :
-    Espèces :
-        nom :: texte
-        l'espèce fleur hérite de point et contient nom
+espèces
+	nom est un texte
+	espèce fleur hérite de point et contient nom
 
-Principal :
-    Rôles :
-        § champs :: toile, couleur vaut "jaune mimosa"
-        § fleurs :: casier de fleur
-        § message_fleur :: graffiti,  x vaut 114, y vaut 539, ...
-            couleur vaut "noir", texte vaut "Déplace la souris sur les fleurs !", position vaut 1, taille vaut 10
-        § pointeur :: point, couleur vaut "blanc"
-    Actions :
-        efface toile
-        projette champs & message_fleur & pointeur
-        pour chaque couleurs, ajoute semer(joker) dans fleurs
-        ("boucle infinie")
-        tant que vrai, lis
-            déplace pointeur vers sourisx et sourisy
-            pour chaque fleurs, lis
-                si pointeur est en collision avec joker alors ...
-texte@message_fleur vaut nom@joker
-            ferme
-            temporise
-        ferme
+principal :
+	champs est une toile, couleur vaut "jaune mimosa"
+	fleurs est un casier de fleur
+	message_fleur est un graffiti,  x vaut 114, y vaut 539, couleur vaut "noir", texte vaut "Déplace la souris sur les fleurs !", position vaut 1, taille vaut 10
+	pointeur est un point, couleur vaut "blanc"
+        //projette champs & message_fleur & pointeur
+	pour chaque couleurs ajoute semer(joker) dans fleurs
+	tant que vrai
+		déplace pointeur vers sourisx et sourisy
+		pour chaque fleurs
+			si pointeur.collision(joker)
+				texte@message_fleur prend nom@joker
+			ferme
+		ferme
+		temporise // Bloc le programme et attend que la souris de l'utilisateur bouge
+	ferme
 
-Semer :
-    Rôles :
-        * nom :: texte
-        § fleur :: fleur
-    Actions :
-        couleur@fleur & nom@fleur vaut nom
-        taille@fleur vaut 10
-        déplace fleur vers hasard(600) et hasard(600)
-        projette fleur
-        retourne fleur
+semer : nom
+	fleur est une fleur
+	couleur@fleur & nom@fleur vaut nom
+	taille@fleur vaut 20
+	déplace fleur vers hasard(600) et hasard(600)
+	retourne fleur
 ```
 
 Vous êtes enfin prêt pour admirer, puis réviser vos couleurs !
