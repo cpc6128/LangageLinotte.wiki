@@ -168,7 +168,7 @@ ferme
 
 Il est parfois utile de découper un programme en plusieurs fonctions :
 
-```cobol
+```java
 // Exemple inspiré du manuel utilisateur du CPC 6128 (page 32)
 efface tableau
 affiche dame("")
@@ -331,14 +331,23 @@ demande prénom ; affiche prénom
 demande nom ; affiche nom
 ```
 
-- A l'inverse, il est possible de découper une ligne !
+- Syntaxe simplifiée pour écrire des casiers :
+
+Forme normale :
 
 ```java
-todo
+animaux est un casier de textes valant "Koala", "Panda", "Kangourou"
+pour chaque animaux affiche joker
+```
+
+Et la forme simplifiée :
+
+```java
+pour chaque {"Koala", "Panda", "Kangourou"} affiche joker
 ```
 
 Le joker est un acteur particulier car celui-ci est alimenté par Linotte dés que l'on utilise la forme simple des boucles : "pour chaque X ".
-Dans cet exemple, à chaque itération, il prend une valeur successive du tableau "prénoms".
+Dans cet exemple, à chaque itération, il prend une valeur successive du casier "animaux".
 
 - Inférence de types :
 L'interprète Linotte détermine automatique le rôle d'un acteur s'il n'est pas précisé.
