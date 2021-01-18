@@ -441,8 +441,10 @@ détail : bébête
 
 L'exécution de cet exemple affiche sur le tableau de l'Atelier les lignes suivantes :
 
+```
 Le chat de la famille des félins mange des souris
 Le chien de la famille des canidés mange des os
+```
 
 ## L'héritage
 
@@ -480,6 +482,7 @@ Semer :
 Exécutez ce programme dans l'atelier et admirez le résultat !
 
 Toutes les couleurs connues du langage s'affichent aléatoirement. Ce tableau est beau mais presque inutile ! Ce que l'on souhaite : c'est afficher le nom de la couleur dés que l'on passe la souris sur un des points colorés.
+
 Pour cela, nous allons créer l'espèce fleur qui héritera du point et qui contiendra un nouvel attribut : nom. Il portera le nom de la couleur.
 
 ```java
