@@ -455,7 +455,7 @@ Chaque espèce contient ces attributs spécifiques tels que : la taille, la coul
 Regardons cet exemple simple affichant un nuage de points :
 
 ```java
-champs est une toile, couleur vaut "jaune mimosa"
+champs est une toile, couleur prend "jaune mimosa"
 pour chaque couleurs, semer(joker)
 
 semer : nom
@@ -468,7 +468,7 @@ semer : nom
 
 Exécutez ce programme dans l'atelier et admirez le résultat !
 
-Remarque Avez-vous remarqué dans le programme ci-dessus que l'on peut écrire `couleur de fleur` ainsi `couleur@fleur` !
+Remarque sucrée : avez-vous remarqué dans le programme ci-dessus que l'on peut écrire `couleur de fleur` ainsi `couleur@fleur` !
 
 Toutes les couleurs connues du langage s'affichent aléatoirement. Ce tableau est beau mais presque inutile ! Ce que l'on souhaite : c'est afficher le nom de la couleur dés que l'on passe la souris sur un des points colorés.
 
@@ -480,10 +480,10 @@ espèces
 	espèce fleur hérite de point et contient nom
 
 principal :
-	champs est une toile, couleur vaut "jaune mimosa"
+	champs est une toile, couleur prend "jaune mimosa"
 	fleurs est un casier de fleur
-	message_fleur est un graffiti,  x vaut 114, y vaut 539, couleur vaut "noir", texte vaut "Déplace la souris sur les fleurs !", position vaut 1, taille vaut 10
-	pointeur est un point, couleur vaut "blanc"
+	message_fleur est un graffiti,  x prend 114, y prend 539, couleur prend "noir", texte prend "Déplace la souris sur les fleurs !", position prend 1, taille prend 10
+	pointeur est un point, couleur prend "blanc"
         //projette champs & message_fleur & pointeur
 	pour chaque couleurs ajoute semer(joker) dans fleurs
 	tant que vrai
@@ -498,8 +498,8 @@ principal :
 
 semer : nom
 	fleur est une fleur
-	couleur@fleur & nom@fleur vaut nom
-	taille@fleur vaut 20
+	couleur@fleur & nom@fleur prend nom
+	taille@fleur prend 20
 	déplace fleur vers hasard(600) et hasard(600)
 	retourne fleur
 ```
@@ -513,26 +513,19 @@ L'interaction avec les éléments graphiques est facilitée par l'association d'
 Dans l'exemple suivant, une action sera exécutée à la fin d'un glisser-déposer sur un des deux objets centre ou boule :
 
 ```java
-Collision :
-        centre :: cercle,  x vaut 311, y vaut 285, ...
-couleur vaut "rouge", plein vaut "oui", rayon vaut 50
-        boule :: rectangle,  largeur vaut 40, ...
-hauteur vaut 20, couleur vaut "noir", plein vaut "oui"
+centre est un cercle,  x prend 311, y prend 285, couleur prend "rouge", plein prend "oui", rayon prend 50
+boule est un rectangle,  largeur prend 40, hauteur prend 20, couleur prend "noir", plein prend "oui"
+salle est une toile, couleur prend "blanc"
 
-Principal :
-    Rôles :
-        § salle :: toile, couleur vaut "blanc"
-    Actions :
-        Efface toile
-        Projette salle & centre & boule
-        Fais réagir boule & centre à "glisser-déposer" pour changement
-        Tant que vrai, temporise
+fais réagir boule & centre à "glisser-déposer" pour changement
+tant que vrai temporise // boucle infinie
 
-Changement :
-    Actions :
-        Si boule est en collision avec centre alors couleur@centre vaut "jaune"
-        Sinon couleur @ centre vaut "rouge"
-        Reviens
+changement : // ce n'est pas une fonction mais une méthode (aucune valeur doit être retounée)
+	si boule.collision(centre)
+		couleur@centre prend "jaune"
+	ferme
+	sinon couleur@centre prend "rouge"
+	reviens
 ```
 
 D'autres types d'évènements peuvent être utilisés : souris entrante, souris sortante, clic souris, double clic souris et clic droit souris.
@@ -544,29 +537,25 @@ Tels des Legos, les espèces sont des objets modifiables : on peut les enrichir 
 Dans l'exemple suivant, on associe la méthode fonctionnelle présentation à l'espèce Marjordome.
 
 ```java
-Majordome  :
-    Espèces :
-        l'espèce marjordome hérite de entité
+espèces
+	espèce marjordome hérite de entité // entité est une espèce vide
 
-Principal :
-    Rôles :
-        messager :: marjordome
-        nom :: texte <- "Jules"
-    Actions :
-        attache nom à messager
-        attache présentation à messager
-        affiche messager.présentation()
+principal :
+	messager est un marjordome
+	nom est un texte valant "Jules"
+	attache nom à messager
+	attache présentation à messager
+	affiche messager.présentation()
 
-présentation :
-    Rôles :
-        *moi :: marjordome
-    Actions :
-        retourne "Je suis votre serviteur " + nom@moi + "."  
+présentation : // Implicitement, le paramètre moi est créé.
+	retourne "Je suis votre serviteur {nom@moi}."
 ```
 
 Et sur le tableau, s'affiche :
 
+```
 Je suis votre serviteur Jules.
+```
 
 ## Le clonage
 
