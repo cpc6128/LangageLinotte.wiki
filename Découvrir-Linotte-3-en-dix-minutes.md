@@ -586,6 +586,8 @@ Sur le tableau, s'affiche 100 fois :
 Le stormtrooper va effectuer une attaque de 1125 points !
 ```
 
+Remarque : pour cloner un objet, au lieu d'utiliser le symbole #, vous pouvez utiliser la fonction clone() : `ajoute clone(prototype) dans armée`
+
 ## Programmation d'IHM
 
 Et pour le plaisir, voici un exemple de création d'IHM en quelques lignes :
