@@ -297,6 +297,24 @@ prénom prend "Jules"
 prénom = "Jules"
 ```
 
+- Forcer l'Atelier à demander des valeurs :
+
+Si la première commande d'un programme est une fonction avec des paramètres, automatiquement, l'Atelier va demander à l'utilisateur les valeurs des paramètres.
+Si la dernière commande est le verbe `retourner`, l'Atelier affiche la valeur sur le tableau.
+
+```java
+fibo : n
+	si n < 2 retourne n
+	sinon retourne fibo(n-1) + fibo(n-2)
+```
+
+L'exécution de ce programme va produire cet affichage : 
+
+```
+Quelle est la valeur de l'acteur 'n' ? 20      
+6765
+```
+
 - Interpolation de chaîne :
 
 ```java
