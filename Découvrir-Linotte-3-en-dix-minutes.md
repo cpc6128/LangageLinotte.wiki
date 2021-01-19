@@ -301,7 +301,7 @@ prénom = "Jules"
 
 ```java
 prénom est un texte valant "Amandine"
-affiche "Bonjour, ${prénom} !"
+affiche "Bonjour, {prénom} !"
 ```
 
 - Regrouper plusieurs actions identiques en une ligne :
@@ -358,7 +358,7 @@ L'interprète Linotte détermine automatique le rôle d'un acteur s'il n'est pas
 ```java
 prénom valant "Amandine" // nous avons supprimé "est un texte"
 âge valant 1 
-affiche "Bonjour, ${prénom} a ${âge*12} mois !"
+affiche "Bonjour, {prénom} a {âge*12} mois !"
 ```
 
 ## Attraper les erreurs
