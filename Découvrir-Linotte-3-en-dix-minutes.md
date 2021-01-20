@@ -54,6 +54,7 @@ Si vous l'essayez dans l'Atelier, vous obtiendrez à l'affichage :
 `Bonjour, Nicolas`
 
 ### Des types simples
+***
 
 Le langage propose seulement 5 types qui sont :
 texte, nombre, drapeau, casier, espèce
