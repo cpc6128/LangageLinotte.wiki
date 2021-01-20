@@ -676,22 +676,22 @@ C:\Documents and Settings\<utilisateur>\web (sous windows)
 /home/<utilisateur>/web (sous Linux)
 
 ```java
-<%§ action :: texte vide%>
-<%§ n :: nombre vide%>
-<%§ durée :: nombre vide%>
+<%§ action est un texte %>
+<%§ n est un nombre %>
+<%§ durée est un nombre %>
 <html>
-<head><title>Suite de Syracuse en ligne</title></head>
+<head><title>La suite de Syracuse in the web !</title></head>
 <body>
 <h1>Suite de Syracuse :</h1>
 <%
-   demande action
-   si action == "resultat" alors lis
+   demande action // Récupère le paramètre http action
+   si action = "resultat"
       demande n
-      tant que n > 1, lis
-                durée vaut durée + 1
-                si (n mod 2) == 0 alors n vaut n / 2
-                sinon n vaut n * 3 + 1
-          ferme        
+      tant que n > 1
+                durée prend durée + 1
+                si (n mod 2) = 0, n prend n / 2
+                sinon n prend n * 3 + 1
+      ferme        
 %>
     La durée du vol est égale à <%affiche durée%>
     <form action="syracuse.wliv" method="post">
@@ -699,7 +699,7 @@ C:\Documents and Settings\<utilisateur>\web (sous windows)
     </form>   
 <%
    ferme
-   sinon lis
+   sinon 
 %>
     <form action="syracuse.wliv" method="post">
           <input type="hidden" name="action" value="resultat" />
