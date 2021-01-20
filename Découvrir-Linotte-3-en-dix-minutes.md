@@ -675,10 +675,10 @@ Déposez le fichier suivant nommé syracuse.wliv dans le répertoire :
 C:\Documents and Settings\<utilisateur>\web (sous windows)
 /home/<utilisateur>/web (sous Linux)
 
-```java
-<%§ action est un texte %>
-<%§ n est un nombre %>
-<%§ durée est un nombre %>
+```ejs
+<% action est un texte %>
+<% n est un nombre %>
+<% durée est un nombre %>
 <html>
 <head><title>La suite de Syracuse in the web !</title></head>
 <body>
