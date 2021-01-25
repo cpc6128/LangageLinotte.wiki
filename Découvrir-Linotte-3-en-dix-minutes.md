@@ -459,6 +459,43 @@ Verbe parcourir
 
 todo
 
+### Les fonctions internes
+***
+
+todo 
+
+```java
+code :
+	chaine est un texte valant "bonjour la TERRE et les terriens !"
+	affiche chaine.inverser()
+	affiche chaine.minuscule()
+	affiche chaine.majuscule()
+	affiche chaine.minuscule().remplacer("terr", "lun").majuscule()
+	affiche chaine.taille()
+	affiche chaine.position(0,"terr")
+	affiche chaine.position(0,"lun")
+	affiche chaine.position(13,"terr")
+	affiche chaine.extraire(0,7)
+	affiche chaine.capitaliser()
+	affiche chaine.mélanger()
+```
+
+
+```
+! sneirret sel te ERRET al ruojnob
+bonjour la terre et les terriens !
+BONJOUR LA TERRE ET LES TERRIENS !
+BONJOUR LA LUNE ET LES LUNIENS !
+34
+11
+-1
+24
+bonjour
+Bonjour La Terre Et Les Terriens !
+tnralsR Eueo rEnR!ejso beltei   rT
+```
+
+
 ### Les espèces
 ***
 
