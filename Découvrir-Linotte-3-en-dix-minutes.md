@@ -393,6 +393,19 @@ prénom valant "Amandine" // nous avons supprimé "est un texte"
 affiche "Bonjour, {prénom} a {âge*12} mois !"
 ```
 
+- Le verbe fermer :
+
+Le verbe fermer `ferme` peut être remplacé par le symbole `§`
+
+```java
+si heure < 12
+	affiche "Nous sommes le matin"
+§
+sinon
+	affiche "Nous sommes l'après-midi"
+§	
+```
+
 ### Attraper les erreurs
 ***
 
