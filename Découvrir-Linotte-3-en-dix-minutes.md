@@ -454,24 +454,60 @@ Pas besoin de longues explications car c'est très simple à mettre en place.
 Au lieu d'utiliser le verbe Parcourir, on utilise le verbe Appeler :
 
 ```java
-code :
-	appelle alarme
-	pour chaque 10
-		attends 1 seconde
-		affiche "tic"
-		attends 1 seconde
-		affiche "tac"
-	ferme
+appelle alarme
+appelle pièces
+attends 10 secondes
+affiche "Don Salluste : Gouzi, gouzi, gouzi !"
+observe pièces
+affiche "Don Salluste : Il en manque une !!"
 
 alarme :
-	attends 6 secondes
-	affiche "Driiing... Driiing.... C'est l'Or, Il est l'Or, Monsignor !"
-	attends 6 secondes
-	affiche "Driiing... Driiing.... Il est l'Or de se réveiller, il est huit Or !"
+	attends 8 secondes
+	affiche "Blaze : C'est l'hoooor, il est l'hoooor, Monsignoooor !"
+	attends 8 secondes
+	affiche "Blaze : Il est l'hoooor de se réveiller, il est huit hoooor !"
+	reviens
+
+pièces :
+	pour chaque 10
+		attends 1 seconde
+		affiche "[clic clic !]"
+		attends 1 seconde
+		affiche "[clac ding !]"
+	ferme
 	reviens
 ```
 
-Le verbe Observer attend que toutes les tâches "sleep" soient terminées.
+Le verbe Observer attend que la tâche "pièces" soit terminée. Ce programme va produire ce texte : 
+
+```
+[clic clic !]
+[clac ding !]
+[clic clic !]
+[clac ding !]
+[clic clic !]
+[clac ding !]
+[clic clic !]
+Blaze : C'est l'hoooor, il est l'hoooor, Monsignoooor !
+[clac ding !]
+[clic clic !]
+Don Salluste : Gouzi, gouzi, gouzi !
+[clac ding !]
+[clic clic !]
+[clac ding !]
+[clic clic !]
+[clac ding !]
+[clic clic !]
+Blaze : Il est l'hoooor de se réveiller, il est huit hoooor !
+[clac ding !]
+[clic clic !]
+[clac ding !]
+[clic clic !]
+[clac ding !]
+Don Salluste : Il en manque une !!
+```
+
+
 
 ### Méthode ou fonction ?
 ***
