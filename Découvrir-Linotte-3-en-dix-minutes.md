@@ -454,12 +454,20 @@ Pas besoin de longues explications car c'est très simple à mettre en place.
 Au lieu d'utiliser le verbe Parcourir, on utilise le verbe Appeler :
 
 ```java
-pour chaque {7, 1, 3, 2, 5, 6, 4, 0, 3} appelle sleep avec joker
-observe sleep
+code :
+	appelle alarme
+	pour chaque 10
+		attends 1 seconde
+		affiche "tic"
+		attends 1 seconde
+		affiche "tac"
+	ferme
 
-sleep : élément
-	attends élément secondes
-	affiche élément
+alarme :
+	attends 6 secondes
+	affiche "Driiing... Driiing.... C'est l'Or, Il est l'Or, Monsignor !"
+	attends 6 secondes
+	affiche "Driiing... Driiing.... Il est l'Or de se réveiller, il est huit Or !"
 	reviens
 ```
 
