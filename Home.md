@@ -4,18 +4,18 @@ Liens vers les différents documents, vidéos, tutoriels existants :
 
 En cours de rédaction...
 
-:page_facing_up: [Découvrir Linotte 3 en 10 minutes](https://github.com/cpc6128/LangageLinotte/wiki/D%C3%A9couvrir-Linotte-3-en-dix-minutes)
+:page_facing_up: :star: [Découvrir Linotte 3 en 10 minutes](https://github.com/cpc6128/LangageLinotte/wiki/D%C3%A9couvrir-Linotte-3-en-dix-minutes)
 
-:movie_camera: Tutoriel Linotte 3 en vidéos : https://www.youtube.com/playlist?list=PLAub6KyFegNLF_rmm93WQL7XPw0YyKpPq
+:movie_camera: :star: Tutoriel Linotte 3 en vidéos : https://www.youtube.com/playlist?list=PLAub6KyFegNLF_rmm93WQL7XPw0YyKpPq
 
 
 ***
 
 ### Linotte 2.X
 
-:page_facing_up: [Les bases syntaxiques ou découvrir Linotte en 10 minutes](http://langagelinotte.free.fr/linotte/10minutes/10minutes20.html)
+:blue_book: :star: [Découvrir la programmation avec le langage Linotte par Wam](https://bitbucket.org/metalm/langagelinotte/downloads/Documentation_Linotte_2.1.5.pdf)
 
-:blue_book: [Découvrir la programmation avec le langage Linotte par Wam](https://bitbucket.org/metalm/langagelinotte/downloads/Documentation_Linotte_2.1.5.pdf)
+:page_facing_up: [Les bases syntaxiques ou découvrir Linotte en 10 minutes](http://langagelinotte.free.fr/linotte/10minutes/10minutes20.html)
 
 :bar_chart: http://langagelinotte.free.fr/linotte/presentation2.pdf
 
