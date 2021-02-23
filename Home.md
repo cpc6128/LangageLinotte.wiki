@@ -1,4 +1,4 @@
-Lien vers les différents documents existants : 
+Liens vers les différents documents, vidéos, tutoriels existants : 
 
 ### Linotte 3.X
 
@@ -7,6 +7,9 @@ En cours de rédaction...
 :page_facing_up: [Découvrir Linotte 3 en 10 minutes](https://github.com/cpc6128/LangageLinotte/wiki/D%C3%A9couvrir-Linotte-3-en-dix-minutes)
 
 :movie_camera: Tutoriel Linotte 3 en vidéos : https://www.youtube.com/playlist?list=PLAub6KyFegNLF_rmm93WQL7XPw0YyKpPq
+
+
+***
 
 ### Linotte 2.X
 
@@ -28,10 +31,13 @@ Quelques vidéos :
 
 :movie_camera: Linotte en vidéo par Zamirh : [Présentation des capacités 2D du langage](http://www.dailymotion.com/video/xuuz6h_presentation-jeu-video-2d-en-linotte_videogames)
 
+***
 
 ### Linotte 1.X
 
 :page_facing_up: http://langagelinotte.free.fr/wiki/index.php?title=Accueil
+
+***
 
 ### Linotte 0.X 
 
