@@ -1,20 +1,20 @@
 # Dix minutes pour découvrir les bases
 
 
-### Remarques
+### :mega: Remarques
 ***
 
 
 - Ce document présente rapidement quelques fonctionnalités du langage Linotte.
 - Ce n'est pas un tutoriel pour apprendre à programmer.
 
-### Prérequis
+### :bell: Prérequis
 ***
 
 - Avoir installé l'Atelier Linotte :
 http://langagelinotte.free.fr/wordpress
 
-### Présentation
+### :clapper: Présentation
 ***
 
 Linotte est un langage de programmation très simple à prendre en main. Ces principales caractéristiques sont :
@@ -26,12 +26,12 @@ Linotte est un langage de programmation très simple à prendre en main. Ces pri
 - programmation graphique et événementielle
 - programmation web dynamique
 
-### Des applications puissantes
+### :mortar_board: Des applications puissantes
 ***
 
 Malgré sa simplicité apparente, le langage peut produire des programmes complexes.
 
-### Premier pas
+### :monkey: Premier pas
 ***
 
 ```java
@@ -40,7 +40,7 @@ affiche "Bonjour !"
 
 En 1 ligne, nous avons écrit un premier programme qui peut être directement exécuté dans l'atelier Linotte.
 
-### Exemple avec une variable
+### :flashlight: Exemple avec une variable
 ***
 
 La notion de variables en Linotte s'exprime à travers la notion d'acteurs. Un acteur est caractérisé par un nom, un rôle (un type) et une valeur.
@@ -53,7 +53,7 @@ Cet exemple créé l'acteur prénom typé texte et contiendra la valeur "Nicolas
 Si vous l'essayez dans l'Atelier, vous obtiendrez à l'affichage :
 `Bonjour, Nicolas`
 
-### Des types simples
+### :flashlight: Des types simples
 ***
 
 Le langage propose seulement 5 types qui sont :
@@ -61,7 +61,7 @@ texte, nombre, drapeau, casier, espèce
 
 Nous verrons à travers les exemples comment les utiliser.
 
-### Interaction avec l'utilisateur
+### :flashlight: Interaction avec l'utilisateur
 
 Le verbe Demander interroge l'utilisateur :
 
@@ -80,7 +80,7 @@ questionne prénom sur "Quel est ton prénom ?"
 affiche "Bonjour, " + prénom
 ```
 
-### Fonctions mathématiques
+### :flashlight: Fonctions mathématiques
 ***
 
 Les fonctions disponibles sont :
@@ -128,7 +128,7 @@ ferme
 affiche durée
 ```
 
-### Les conditions
+### :flashlight: Les conditions
 ***
 
 Le langage propose les conditions suivantes :
@@ -174,7 +174,7 @@ sinon
 ferme
 ```
 
-### Les fonctions et paramètres
+### :flashlight: Les fonctions et paramètres
 ***
 
 Il est parfois utile de découper un programme en plusieurs fonctions :
@@ -221,7 +221,7 @@ affiche "Bravo, tu es trop fort !"
 ```
 
 
-### La récursivité
+### :flashlight: La récursivité
 ***
 
 Implémenter des algorithmes récursifs en Linotte est possible. Le meilleur exemple... la suite de Fibonacci :
@@ -237,7 +237,7 @@ fibo : n
 	sinon retourne fibo(n-1) + fibo(n-2)
 ```
 
-### Les boucles
+### :flashlight: Les boucles
 ***
 
 Les boucles, briques essentielles lors de l'élaboration d'algorithme sont présentes sous différentes formes dans le langage Linotte.
@@ -284,7 +284,7 @@ question : prénom
 	retourne valeur
 ```
 
-### Un peu de sucre ?
+### :flashlight:  Un peu de sucre ?
 ***
 
 Quelques raccourcis très utiles sont proposés.
@@ -406,7 +406,7 @@ sinon
 §	
 ```
 
-### Attraper les erreurs
+### :flashlight: Attraper les erreurs
 ***
 
 Nous sommes tous un peu des têtes de linotte... Une erreur est vite arrivée dans l'élaboration d'un algorithme. Pour s'en protéger, et surtout, pour mieux comprendre l'origine du problème, on entoure son algorithme du bloc Essayer. Celui-ci permet au développeur de procéder à son l'analyse et à sa correction :
@@ -446,7 +446,7 @@ ferme
 
 On avance dans l'algorithme en cliquant sur le bouton "Pas à pas" de l'Atelier.
 
-### Parallélisation des traitements
+### :flashlight: Parallélisation des traitements
 ***
 
 Linotte est une tête bien faite ! Ce n'est pas une tâche mais plusieurs qu'elle est capable de traiter en même temps !
@@ -509,14 +509,14 @@ Don Salluste : Il en manque une !!
 
 
 
-### Méthode ou fonction ?
+### :flashlight:  Méthode ou fonction ?
 ***
 
 Verbe parcourir
 
 todo
 
-### Les fonctions internes
+### :flashlight: Les fonctions internes
 ***
 
 todo 
@@ -553,7 +553,7 @@ tnralsR Eueo rEnR!ejso beltei   rT
 ```
 
 
-### Les espèces
+### :flashlight: Les espèces
 ***
 
 L'exemple suivant introduit un nouveau type de variable : les espèces. Celles-ci peuvent contenir une ou plusieurs caractéristiques (ou attributs) :
@@ -581,7 +581,7 @@ Le chat de la famille des félins mange des souris
 Le chien de la famille des canidés mange des os
 ```
 
-### L'héritage
+### :flashlight: L'héritage
 ***
 
 Le langage Linotte propose des espèces qui ont des capacités graphiques : elles peuvent s'afficher sur la toile. Voici le graffiti dont le rôle est d'afficher du texte ; Linotte propose également le cercle, le rectangle, l'image, le praxinoscope. La liste complète est disponible dans le tutoriel du langage.
@@ -642,7 +642,7 @@ semer : nom
 
 Vous êtes enfin prêt pour admirer, puis réviser vos couleurs !
 
-### Les évènements
+### :flashlight: Les évènements
 ***
 
 L'interaction avec les éléments graphiques est facilitée par l'association d'un traitement à une action effectuée par l'utilisateur.
@@ -667,7 +667,7 @@ changement : // ce n'est pas une fonction mais une méthode (aucune valeur doit 
 
 D'autres types d'évènements peuvent être utilisés : souris entrante, souris sortante, clic souris, double clic souris et clic droit souris.
 
-### Les prototypes
+### :flashlight: Les prototypes
 ***
 
 Tels des Legos, les espèces sont des objets modifiables : on peut les enrichir pour y ajouter des nouveaux attributs et même, des fonctions.
@@ -695,7 +695,7 @@ Et sur le tableau, s'affiche :
 Je suis votre serviteur Jules.
 ```
 
-### Le clonage
+### :flashlight: Le clonage
 ***
 
 Linotte supporte nativement le clonage (duplication d'un objet à l'identique). Celui-ci est effectué en préfixant la variable du symbole dièse :
@@ -727,7 +727,7 @@ Le stormtrooper va effectuer une attaque de 1125 points !
 
 Remarque : pour cloner un objet, au lieu d'utiliser le symbole #, vous pouvez utiliser la fonction clone() : `ajoute clone(prototype) dans armée`
 
-### Programmation d'IHM
+### :flashlight: Programmation d'IHM
 ***
 
 Et pour le plaisir, voici un exemple de création d'IHM en quelques lignes :
@@ -760,7 +760,7 @@ bouger bouton : bouton // Objet qui reçoit l'action. Ici, le bouton "Blanc"
 
 Testez cet exemple dans l'Atelier et répondez bien ! 😜
 
-### Programmation Web
+### :flashlight: Programmation Web
 ***
 
 Et continuons notre plaisir en créant cette fois-ci une page HTML dynamique facilement : l'Atelier Linotte intègre un serveur Web (Jetty).
