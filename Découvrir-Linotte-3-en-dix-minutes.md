@@ -61,7 +61,7 @@ texte, nombre, drapeau, casier, espèce
 
 Nous verrons à travers les exemples comment les utiliser.
 
-### :flashlight: Interaction avec l'utilisateur
+### :speaker: Interaction avec l'utilisateur
 
 Le verbe Demander interroge l'utilisateur :
 
@@ -237,7 +237,7 @@ fibo : n
 	sinon retourne fibo(n-1) + fibo(n-2)
 ```
 
-### :flashlight: Les boucles
+### :repeat_one: Les boucles
 ***
 
 Les boucles, briques essentielles lors de l'élaboration d'algorithme sont présentes sous différentes formes dans le langage Linotte.
@@ -284,7 +284,7 @@ question : prénom
 	retourne valeur
 ```
 
-### :flashlight:  Un peu de sucre ?
+### :lollipop: Un peu de sucre ?
 ***
 
 Quelques raccourcis très utiles sont proposés.
@@ -406,7 +406,7 @@ sinon
 §	
 ```
 
-### :flashlight: Attraper les erreurs
+### :checkered_flag: Attraper les erreurs
 ***
 
 Nous sommes tous un peu des têtes de linotte... Une erreur est vite arrivée dans l'élaboration d'un algorithme. Pour s'en protéger, et surtout, pour mieux comprendre l'origine du problème, on entoure son algorithme du bloc Essayer. Celui-ci permet au développeur de procéder à son l'analyse et à sa correction :
