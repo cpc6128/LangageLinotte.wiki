@@ -39,6 +39,8 @@ Quelques vidéos :
 
 :page_facing_up: http://langagelinotte.free.fr/wiki/index.php?title=Accueil
 
+📁  Anciennes versions de l'Atelier : https://code.google.com/archive/p/langagelinotte/downloads
+
 ***
 
 ### Linotte 0.X 
