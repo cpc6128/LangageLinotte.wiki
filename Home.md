@@ -19,6 +19,8 @@ En cours de rédaction...
 
 :bar_chart: http://langagelinotte.free.fr/linotte/presentation2.pdf
 
+🔢 Code source de la version 2.7.6  https://bitbucket.org/metalm/atelier/src/version_2.7.6/
+
 Quelques vidéos :
 
 :movie_camera: Présentation en vidéo 1 : [Présentation de l’atelier de programmation du langage Linotte](https://www.youtube.com/watch?v=RZAEEY4POBY)
