@@ -4,7 +4,7 @@ Liens vers les différents documents, vidéos, tutoriels existants :
 
 :blue_book: :star: [Les notions de base de programmation en Linotte par XP-Rico](https://github.com/cpc6128/LangageLinotte/releases/download/v3.9/Cours.de.programmation.Linotte.version.3.9.pdf)
 
-:page_facing_up: :star: [Découvrir Linotte 3 en 10 minutes](https://github.com/cpc6128/LangageLinotte/wiki/D%C3%A9couvrir-Linotte-3-en-dix-minutes)
+:page_facing_up: [Découvrir Linotte 3 en 10 minutes](https://github.com/cpc6128/LangageLinotte/wiki/D%C3%A9couvrir-Linotte-3-en-dix-minutes)
 
 :movie_camera: :star: Tutoriel Linotte 3 en vidéos : https://www.youtube.com/playlist?list=PLAub6KyFegNLF_rmm93WQL7XPw0YyKpPq
 
