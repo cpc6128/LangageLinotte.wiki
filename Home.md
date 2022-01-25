@@ -8,7 +8,7 @@ Liens vers les différents documents, vidéos, tutoriels existants :
 
 :movie_camera: :star: Tutoriel Linotte 3 en vidéos : https://www.youtube.com/playlist?list=PLAub6KyFegNLF_rmm93WQL7XPw0YyKpPq
 
-:page_facing_up: Ateliers pour le collège : https://github.com/cpc6128/LangageLinotte/issues?q=is%3Aissue+is%3Aopen+label%3AAtelier+sort%3Acreated-asc
+:page_facing_up: [Ateliers de programmation pour le collège](https://github.com/cpc6128/LangageLinotte/issues?q=is%3Aissue+is%3Aopen+label%3AAtelier+sort%3Acreated-asc)
 
 
 ***
