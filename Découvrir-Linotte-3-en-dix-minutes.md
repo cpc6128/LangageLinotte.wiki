@@ -19,10 +19,8 @@ http://langagelinotte.free.fr/wordpress
 
 Linotte est un langage de programmation très simple à prendre en main. Ces principales caractéristiques sont :
 
-- programmation impérative (pour les débutants)
-- programmation fonctionnelle (pour la programmation d'algorithmes)
+- programmation fonctionnelle
 - programmation orientée objet
-- programmation orientée prototype
 - programmation graphique et événementielle
 - programmation web dynamique
 
@@ -46,7 +44,7 @@ En 1 ligne, nous avons écrit un premier programme qui peut être directement ex
 La notion de variables en Linotte s'exprime à travers la notion d'acteurs. Un acteur est caractérisé par un nom, un rôle (un type) et une valeur.
 
 ```java
-prénom est un texte valant "Nicolas"
+prénom prend "Nicolas"
 affiche "Bonjour, " + prénom
 ```
 Cet exemple créé l'acteur prénom typé texte et contiendra la valeur "Nicolas".
@@ -306,7 +304,6 @@ prénom ?
 - Raccourci pour le verbe Prendre :
 
 ```java
-prénom est un texte
 prénom prend "Jules"
 prénom = "Jules"
 ```
@@ -388,8 +385,8 @@ Dans cet exemple, à chaque itération, il prend une valeur successive du casier
 L'interprète Linotte détermine automatique le rôle d'un acteur s'il n'est pas précisé.
 
 ```java
-prénom valant "Amandine" // nous avons supprimé "est un texte"
-âge valant 1 
+prénom prend "Amandine" // nous avons supprimé "est un texte"
+âge prend 1 
 affiche "Bonjour, {prénom} a {âge*12} mois !"
 ```
 
@@ -413,7 +410,7 @@ Nous sommes tous un peu des têtes de linotte... Une erreur est vite arrivée da
 
 ```java
 /* Algorithme farfelu */
-valeur est un nombre valant 10
+valeur prend 10
 essaie
 	tant que valeur > 0
 		valeur temporaire est un nombre valant valeur - 1
@@ -433,7 +430,7 @@ Et si l'erreur est vraiment insaisissable, utilisons les grands moyens : le déb
 ```java
 /* Algorithme farfelu */
 débogue
-valeur est un nombre valant 10
+valeur prend 10
 tant que valeur > 0
 	valeur temporaire est un nombre valant valeur - 1
 	si (valeur / valeur temporaire) > 0
@@ -523,7 +520,7 @@ todo
 
 ```java
 code :
-	chaine est un texte valant "bonjour la TERRE et les terriens !"
+	chaine prend "bonjour la TERRE et les terriens !"
 	affiche chaine.inverser()
 	affiche chaine.minuscule()
 	affiche chaine.majuscule()
@@ -680,7 +677,7 @@ espèces
 
 principal :
 	messager est un marjordome
-	nom est un texte valant "Jules"
+	nom prend "Jules"
 	attache nom à messager
 	attache présentation à messager
 	affiche messager.présentation()
@@ -702,7 +699,7 @@ Linotte supporte nativement le clonage (duplication d'un objet à l'identique). 
 
 ```java
 espèces
-	énergie est un nombre valant 1000
+	énergie prend 1000
 	espèce stormtrooper hérite de entité et contient énergie
 
 principal :
