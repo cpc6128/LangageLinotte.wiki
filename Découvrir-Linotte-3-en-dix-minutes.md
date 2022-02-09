@@ -329,7 +329,7 @@ Quelle est la valeur de l'acteur 'n' ? 20
 - Interpolation de chaîne :
 
 ```java
-prénom est un texte valant "Amandine"
+prénom prend "Amandine"
 affiche "Bonjour, {prénom} !"
 ```
 
@@ -413,7 +413,7 @@ Nous sommes tous un peu des têtes de linotte... Une erreur est vite arrivée da
 valeur prend 10
 essaie
 	tant que valeur > 0
-		valeur temporaire est un nombre valant valeur - 1
+		valeur temporaire prend valeur - 1
 		si (valeur / valeur temporaire) > 0
 			affiche "Je peux continuer"
 			valeur prend valeur - 1
@@ -432,7 +432,7 @@ Et si l'erreur est vraiment insaisissable, utilisons les grands moyens : le déb
 débogue
 valeur prend 10
 tant que valeur > 0
-	valeur temporaire est un nombre valant valeur - 1
+	valeur temporaire prend valeur - 1
 	si (valeur / valeur temporaire) > 0
 		affiche "Je peux continuer"
 		valeur prend valeur - 1
